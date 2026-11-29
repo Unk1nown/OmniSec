@@ -50,7 +50,6 @@ COLOR_STOPS = [
     (55, 6, 9),
 ]
 
-
 @dataclass
 class ModuloDecorativo:
     ejemplo: str = ""
@@ -338,7 +337,7 @@ def menu_principal() -> None:
     while True:
         limpiar_pantalla()
         print(get_gradient_banner())
-        print(f"\n  {ROJO_BRILLANTE}[+]{RESET} {TEXTO_CLARO}Carpetas en options{RESET}")
+        print(f"\n  {ROJO_BRILLANTE}[+]{RESET} {TEXTO_CLARO}options{RESET}")
         print(f"  {linea_degradada(58)}")
 
         carpetas = obtener_carpetas_opciones()
@@ -352,7 +351,7 @@ def menu_principal() -> None:
                 etiqueta = formatear_etiqueta_carpeta(carpeta, config)
                 print(f"    {ROJO_BRILLANTE}{idx:02d}.{RESET} {etiqueta}")
 
-        print(f"\n    {ROJO_OSCURO}00.{RESET} {ROJO_MEDIO}Salir{RESET}")
+        print(f"\n    {ROJO_OSCURO}00.{RESET} {ROJO_MEDIO}Leave{RESET}")
         print(f"  {linea_degradada(58)}", flush=True)
 
         opcion = leer_entrada(f"\n  {ROJO_BRILLANTE}──(options)──>{RESET} ").strip()
