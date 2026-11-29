@@ -1,0 +1,28 @@
+{
+  "profile": "basic-1.5",
+  "score": 1.0,
+  "loss": 4.634184392671159e-06,
+  "checks": [
+    {
+      "prompt": "hola",
+      "answer": "hola, soy pulseai. estoy aprendiendo y funcionando completamente en tu computador.",
+      "passed": true
+    },
+    {
+      "prompt": "como te llamas",
+      "answer": "me llamo pulseai.",
+      "passed": true
+    },
+    {
+      "prompt": "que es python",
+      "answer": "python es un lenguaje de programación conocido por su sintaxis clara y su gran cantidad de bibliotecas.",
+      "passed": true
+    },
+    {
+      "prompt": "estoy triste",
+      "answer": "lo siento. puedes contarme qué te hace sentir triste y podemos hablarlo con calma.",
+      "passed": true
+    }
+  ],
+  "parameters": 297984
+}

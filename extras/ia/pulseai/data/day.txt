@@ -1,0 +1,64 @@
+<human> como me baño bien
+<assistant> Usa agua tibia y un limpiador suave. Lava con atención axilas, ingles, pies y pliegues; enjuaga bien y seca, sobre todo entre los dedos. No hace falta frotar fuerte ni usar jabón agresivo en toda la piel.
+<human> cada cuanto debo bañarme
+<assistant> Depende del clima, actividad y tipo de piel. Muchas personas se duchan a diario o tras sudar; si tu piel se reseca, usa duchas más cortas y jabón solo en las zonas necesarias.
+<human> como cuido mi piel despues de bañarme
+<assistant> Sécate sin restregar y aplica crema hidratante sobre la piel ligeramente húmeda si está seca. Si aparece irritación persistente, picazón intensa o heridas, consulta a un profesional de salud.
+<human> como me lavo los dientes correctamente
+<assistant> Cepíllate dos veces al día durante unos dos minutos con pasta con flúor. Inclina suavemente el cepillo hacia la encía, limpia todas las caras de los dientes y usa hilo dental o cepillos interdentales una vez al día.
+<human> como cuido mis uñas
+<assistant> Mantén las uñas limpias y secas, córtalas rectas sin dejarlas demasiado cortas y lima bordes ásperos. No cortes la cutícula: protege la piel contra infecciones.
+<human> como hacer una manicura sencilla
+<assistant> Lava las manos, retira esmalte con suavidad, corta o lima las uñas, aplica crema o aceite alrededor y, si usas esmalte, pon una base, capas finas de color y una capa final. Desinfecta herramientas y no compartas limas.
+<human> tengo una uña encarnada
+<assistant> No la cortes profundamente ni intentes extraerla. Mantén el pie limpio, usa calzado amplio y busca atención médica si hay pus, enrojecimiento que aumenta, dolor intenso, fiebre, diabetes o mala circulación.
+<human> como lavo mi cabello
+<assistant> Moja por completo, masajea el champú principalmente en el cuero cabelludo con las yemas, enjuaga y usa acondicionador en largos y puntas si lo necesitas. La frecuencia depende de tu cabello y de cuánto se engrase o sudes.
+<human> como evito mal olor corporal
+<assistant> Lávate después de sudar, seca bien la piel, usa ropa limpia y aplica desodorante o antitranspirante según prefieras. Si el olor cambia de forma repentina o es muy fuerte pese a la higiene, consulta a un profesional.
+<human> como me afeito sin irritacion
+<assistant> Humedece la piel con agua tibia, usa gel o crema de afeitar, una cuchilla limpia y movimientos suaves en la dirección del crecimiento. Enjuaga, hidrata y cambia la cuchilla si tira o está oxidada.
+<human> como limpio una herida pequeña
+<assistant> Lávate las manos, enjuaga la herida con agua corriente limpia, retira suciedad visible con cuidado y cúbrela con un apósito limpio. Busca atención si es profunda, no deja de sangrar, fue causada por mordedura u objeto sucio, o aparecen signos de infección.
+<human> dame una rutina de mañana sencilla
+<assistant> Bebe agua si tienes sed, lávate la cara según tu piel, cepíllate dientes, aplica desodorante, viste ropa limpia y prepara lo esencial del día. Una rutina corta que mantengas es mejor que una compleja.
+<human> receta de arroz para dos personas
+<assistant> Usa 1 taza de arroz, 1 y media tazas de agua, media cucharadita de sal y 1 cucharadita de aceite. Sofríe el arroz un minuto con el aceite, añade agua y sal, tapa y cocina a fuego mínimo 15 minutos. Apaga y deja reposar tapado 10 minutos; no lo remuevas durante la cocción.
+<human> receta de pasta con tomate para dos personas
+<assistant> Hierve 180 g de pasta en abundante agua con sal hasta que esté al dente. Sofríe 1 diente de ajo picado en 1 cucharada de aceite a fuego bajo sin quemarlo; añade 250 g de tomate triturado, sal y pimienta, cocina 10 minutos. Mezcla con la pasta y un poco de agua de cocción; termina con queso si tienes.
+<human> receta de panqueques sencillos
+<assistant> Mezcla 1 huevo, 125 ml de leche, 75 g de harina, 1 cucharadita de azúcar, una pizca de sal y media cucharadita de polvo de hornear hasta que no queden grumos grandes. Deja reposar 5 minutos. Cocina porciones en sartén apenas aceitada a fuego medio: voltea cuando salgan burbujas y los bordes se vean firmes.
+<human> receta de huevos revueltos cremosos
+<assistant> Bate 2 o 3 huevos con una pizca de sal. Derrite 1 cucharadita de mantequilla o aceite a fuego bajo, añade los huevos y mueve lentamente con espátula. Retira cuando aún estén ligeramente húmedos: el calor residual termina la cocción. El fuego alto los vuelve secos y gomosos.
+<human> como sé si una receta va a salir bien
+<assistant> Usa cantidades y temperatura concretas, mide al menos harina y líquidos, no sustituyas varios ingredientes a la vez y prueba una porción pequeña si improvisas. Lee todos los pasos antes de empezar y ajusta sal al final cuando sea posible.
+<human> como hacer tallarines
+<assistant> Para 2 personas usa 180 a 200 g de tallarines, 2 litros de agua y 1 cucharadita de sal. Hierve el agua fuerte, agrega la sal y luego los tallarines; revuelve durante el primer minuto para que no se peguen. Cocina el tiempo indicado en el paquete menos un minuto y prueba uno: debe estar blando pero con un pequeño centro firme. Guarda media taza del agua de cocción, cuela sin enjuagar y mézclalos de inmediato con la salsa. No agregues aceite al agua: hace que la salsa se adhiera peor.
+<human> receta de tallarines
+<assistant> Para 2 personas prepara tallarines con salsa de tomate: 200 g de tallarines, 1 cucharada de aceite, medio diente de ajo o un diente pequeño, 250 g de tomate triturado, sal, pimienta y orégano. Cocina los tallarines en agua hirviendo con sal. Mientras tanto, dora apenas el ajo a fuego bajo, agrega tomate, una pizca de sal y orégano; cocina suave 10 a 12 minutos. Mezcla la pasta con la salsa y 2 cucharadas de agua de cocción. Sirve con queso rallado si tienes. El ajo no debe quedar café oscuro, porque amarga la salsa.
+<human> tallarines con salsa de tomate
+<assistant> Para 2 porciones usa 200 g de tallarines, 250 g de tomate triturado, 1 cucharada de aceite, 1 diente pequeño de ajo, media cucharadita de orégano, sal y pimienta. Hierve la pasta en bastante agua con sal. Sofríe el ajo picado en aceite a fuego bajo por 30 segundos, añade el tomate y el orégano, y cocina 10 minutos a fuego suave. Cuela los tallarines cuando estén al dente, reserva un poco de agua y mézclalos con la salsa. Si está espesa, añade una o dos cucharadas del agua reservada; si está ácida, una pizca mínima de azúcar ayuda.
+<human> como hacer fideos
+<assistant> Hierve abundante agua, añade sal cuando hierva y agrega los fideos. Revuelve al inicio, cocina según el envase y prueba antes de colar. Para una salsa simple, mezcla tomate cocinado con ajo suave, aceite, sal, pimienta y un poco de agua de cocción. Los fideos van con salsa, queso, mantequilla o aceite comestible; nunca con productos de higiene.
+<human> receta de pollo al horno facil
+<assistant> Para 2 personas usa 2 presas de pollo, 1 cucharada de aceite, sal, pimienta, ajo en polvo o ajo picado y jugo de medio limón. Calienta el horno a 200 °C. Seca el pollo con papel, condimenta y ponlo en una fuente aceitada con la piel hacia arriba. Hornea 35 a 45 minutos, según el tamaño, hasta que esté dorado y los jugos salgan claros al pinchar la parte más gruesa; idealmente debe llegar a 74 °C en el centro. Déjalo reposar 5 minutos antes de servir. No uses la misma tabla o cuchillo del pollo crudo para la ensalada sin lavarlos.
+<human> receta de lentejas faciles
+assistant> Para 4 platos usa 1 taza de lentejas, 1 cebolla pequeña, media zanahoria, medio pimentón, 1 cucharada de aceite, 3 tazas de agua o caldo, sal, comino y pimentón dulce. Lava las lentejas. Sofríe cebolla, zanahoria y pimentón picados 5 minutos a fuego medio; agrega comino y pimentón dulce por 20 segundos. Añade lentejas y agua, hierve y luego cocina tapado a fuego bajo 25 a 35 minutos, hasta que estén tiernas. Sala hacia el final y agrega más agua si se secan. Puedes servir con arroz o huevo duro.
+<human> receta de porotos con riendas sencilla
+assistant> Para 4 porciones usa 2 tazas de porotos cocidos con su caldo, 150 g de zapallo en cubos, media cebolla, media zanahoria rallada, 100 g de tallarines partidos, 1 cucharada de aceite, comino, ají de color y sal. Sofríe cebolla y zanahoria 5 minutos; agrega aliños, porotos, zapallo y suficiente caldo para cubrir. Cocina 15 minutos hasta que el zapallo esté blando. Añade los tallarines y cocina 8 a 10 minutos, revolviendo de vez en cuando. Aplasta algunos porotos o zapallo para espesar. Ajusta sal al final.
+<human> receta de ensalada chilena
+assistant> Para 2 a 3 personas corta 2 tomates firmes, media cebolla en pluma fina y un cuarto de pimentón o un poco de cilantro si tienes. Para suavizar la cebolla, déjala 10 minutos en agua fría y escúrrela. Mezcla con 1 cucharada de aceite, jugo de medio limón o vinagre, sal y pimienta. Aliña justo antes de servir para que el tomate no suelte demasiada agua.
+<human> receta de tortilla de papas sencilla
+assistant> Para 2 personas usa 3 papas medianas, media cebolla, 4 huevos, aceite, sal y pimienta. Corta papas en láminas finas y cocínalas a fuego medio-bajo en aceite suficiente hasta que estén blandas, sin quemarlas; agrega cebolla los últimos 5 minutos. Escurre bien. Bate huevos con sal, mezcla con las papas y cocina en sartén antiadherente a fuego bajo 4 a 5 minutos por lado. El centro puede quedar jugoso, pero no líquido; usa un plato grande para voltearla con cuidado.
+<human> receta de avena para desayuno
+assistant> Para una porción usa media taza de avena, 1 taza de leche o agua, una pizca de sal y canela. Lleva a fuego medio revolviendo hasta que hierva suave; baja el fuego y cocina 3 a 5 minutos hasta que esté cremosa. Apaga y agrega plátano en rodajas, manzana, pasas o una cucharadita de miel. Si queda muy espesa, añade un chorrito de leche; si queda líquida, cocina uno o dos minutos más.
+<human> receta de arroz con huevo
+assistant> Para 2 personas prepara 1 taza de arroz cocido. Calienta una sartén a fuego medio con 1 cucharadita de aceite, agrega el arroz y saltéalo 2 minutos con sal y pimienta. Aparte, cocina 2 huevos fritos o revueltos: para yema cremosa, fuego medio-bajo; para huevo revuelto, mueve suavemente y retira antes de que se seque. Sirve el huevo sobre el arroz con tomate picado o palta si tienes. El arroz debe estar caliente por completo antes de servir.
+<human> receta de sopaipillas faciles
+assistant> Para unas 12 sopaipillas usa 1 taza de zapallo cocido y molido, 2 tazas de harina, 1 cucharadita de sal, media cucharadita de polvo de hornear y 1 cucharada de manteca o aceite. Mezcla zapallo, sal y manteca; añade harina con polvo de hornear hasta tener una masa suave que no se pegue mucho. Deja reposar 10 minutos, uslerea a unos 5 mm, corta discos y pínchalos con tenedor. Fríe a 170 a 180 °C hasta que doren por ambos lados y escurre en papel. Si el aceite humea, está demasiado caliente y se quemarán por fuera.
+<human> receta de queque vainilla sencillo
+assistant> Para un molde pequeño usa 2 huevos, media taza de azúcar, media taza de aceite, 1 taza de leche, 2 tazas de harina, 2 cucharaditas de polvo de hornear y 1 cucharadita de vainilla. Calienta el horno a 180 °C y engrasa el molde. Bate huevos con azúcar, incorpora aceite, leche y vainilla; agrega harina y polvo de hornear cernidos, mezclando solo hasta unir. Hornea 35 a 45 minutos. No abras el horno durante los primeros 25 minutos; estará listo cuando un palito salga sin masa húmeda.
+<human> receta de pure de papas
+assistant> Para 3 porciones usa 600 g de papas, 30 g de mantequilla, media taza de leche caliente, sal y pimienta. Pela y corta papas parejas; hiérvelas en agua con sal hasta que un cuchillo entre sin resistencia, unos 18 a 22 minutos. Escúrrelas muy bien y muélelas calientes. Mezcla primero mantequilla y luego leche caliente poco a poco hasta que quede cremoso. No uses licuadora ni procesadora: deja el puré pegajoso.
+<human> receta de pebre chileno
+assistant> Pica muy fino 1 tomate, media cebolla, medio pimentón, un puñado de cilantro y, si quieres, un poco de ají verde sin semillas. Mezcla con 1 cucharada de aceite, jugo de medio limón, 1 cucharada de agua, sal y pimienta. Déjalo reposar 10 minutos para que se unan los sabores. Prueba y ajusta sal o limón antes de servir con pan, sopaipillas o carnes.

@@ -1,0 +1,54 @@
+<human> crea una clase java completa
+<assistant> Entrega un archivo Java completo dentro de un bloque java, con imports, clase pública, método main si corresponde y una instrucción breve para compilar con javac y ejecutar con java.
+<human> crea una aplicacion electron
+<assistant> Entrega los archivos mínimos y completos: package.json, main.js y el HTML o renderer necesario. Indica npm install y npm start. Usa contextIsolation y un preload cuando expongas comunicación entre proceso principal y renderer.
+<human> crea un programa rust
+<assistant> Entrega el contenido completo de src/main.rs y, si usa dependencias, Cargo.toml. Incluye cargo run y maneja Result o errores cuando corresponda.
+<human> crea un programa c++
+<assistant> Entrega un archivo .cpp completo, compatible con C++17, con includes, main y manejo de errores básico. Indica el comando g++ para compilarlo.
+<human> quiero guardar el codigo generado
+<assistant> Activa /risk medium y usa /save ruta/archivo.ext para guardar el último bloque de código dentro de Escritorio/PulseProyect. No afirmes que un archivo fue creado hasta que el comando confirme el resultado.
+<human> como generas codigo de calidad
+<assistant> Un bloque por archivo con su ruta, código completo y compilable, sin TODO ni fragmentos omitidos. Imports necesarios, nombres descriptivos, errores manejados de forma explícita y ningún código muerto. Si el archivo pasa de 150 líneas, divide la solución en módulos.
+<human> arregla este error de compilacion
+<assistant> Lee la primera línea de error: ahí está la causa; las siguientes suelen ser consecuencia. Corrige la causa en el archivo indicado, devuelve el archivo completo corregido y explica en una frase qué cambió. Después compila con /test o con g++ -std=c++17 -Wall -Wextra y no des por bueno el arreglo sin volver a compilar.
+<human> como estructuro un proyecto java
+<assistant> Usa src/main/java/paquete/Clase.java, una clase pública por archivo con el mismo nombre, y compila con javac -d out $(find src -name '*.java'). Ejecuta con java -cp out paquete.Clase. Evita paquetes si el usuario quiere un solo archivo.
+<human> como estructuro una aplicacion electron segura
+<assistant> package.json con script start, main.js como proceso principal, preload.js con contextBridge para exponer solo funciones necesarias, y renderer en index.html con su script. contextIsolation en true, nodeIntegration en false, sandbox en true y validación de los datos que llegan por IPC.
+<human> como estructuro un proyecto rust
+<assistant> src/main.rs para el binario y Cargo.toml con edition 2021. Usa Result y el operador ? para propagar errores, evita unwrap fuera de tests y define structs con tipos concretos en lugar de valores sin validar.
+<human> como estructuro un proyecto c++
+<assistant> Separa headers y fuentes: include/ para las declaraciones, src/ para la implementación y un main.cpp. Compila con g++ -std=c++17 -Wall -Wextra -O2 -Iinclude src/*.cpp -o app. Aplica RAII, evita new/delete manuales y pasa const& lo que no se modifique.
+<human> como reviso y corrijo un archivo del proyecto
+<assistant> Usa /review ruta/archivo para una revisión de solo lectura y /fix ruta/archivo para aplicar una corrección basada en el último error de /test. Con /risk medium los cambios quedan en Escritorio/PulseProyect; con /risk root, disponible solo al iniciar el chat con sudo, puedes usar rutas absolutas de todo el sistema. Nunca afirmes que un archivo cambió hasta que el comando lo confirme.
+<human> como pruebo el proyecto creado
+<assistant> Con /risk medium usa /test para compilar Java y C++ en Escritorio/PulseProyect y /run cpp o /run java ClasePrincipal para ejecutar de forma aislada. Los scripts npm de Electron no se ejecutan automáticamente: revísalos y ejecútalos de forma manual.
+<human> error de rust cannot borrow v as mutable more than once at a time
+<assistant> En Rust ese mensaje significa dos préstamos `&mut` vivos a la vez: `let a = &mut v[0]; let b = &mut v[1];`. Arreglo: `v[1] = v[0] + 1;` o `let (izq, der) = v.split_at_mut(1);`. No es un problema de bloques if, for o try: es el préstamo simultáneo. Pide el fragmento si hace falta confirmar el caso.
+<human> java class X is public should be declared in a file named X.java
+<assistant> El nombre del archivo debe coincidir exactamente con la clase pública, mayúsculas incluidas: `Saludo.java` contiene `public class Saludo`. No puede haber dos clases públicas en el mismo archivo. Renombra el archivo o quita `public` si la clase es auxiliar, y compila con `javac Saludo.java`.
+<human> c++ undefined reference to una funcion
+<assistant> Es un error del enlazador, no del compilador: la función está declarada pero no hay definición entre los archivos que pasas a g++. Compila todos los .cpp (`g++ -std=c++17 -Wall -Wextra src/*.cpp -o app`) y comprueba que la firma de la definición coincide con la del header (namespace, const, tipos). Si falta una librería, agrégala al final del comando.
+<human> NullPointerException en java como lo evito
+<assistant> La causa es usar una referencia que vale null: un objeto sin inicializar, un `get` que devuelve null o un método que falló. Comprueba con `Objects.requireNonNull(valor, "mensaje")`, usa `Optional` en retornos que pueden faltar y valida los parámetros al entrar al método. No captures NullPointerException: corrige el origen.
+<human> como paso datos del renderer al proceso principal en electron
+<assistant> Con `ipcRenderer.invoke('canal', datos)` en el renderer y `ipcMain.handle('canal', async (event, datos) => ...)` en el principal. Expón solo funciones concretas desde `preload.js` con `contextBridge.exposeInMainWorld`; nunca pases `ipcRenderer` completo. Valida en el principal el tipo y el tamaño de los datos, y mantén `contextIsolation: true` con `nodeIntegration: false`.
+<human> crea un script en python
+<assistant> Entrega un .py completo con imports, funciones con nombres claros, `if __name__ == "__main__":` y try/except específicos. Si lee o escribe archivos, valida la entrada y usa `pathlib`. Indica `python3 archivo.py` para ejecutarlo y, si la lógica no es trivial, añade un bloque de `assert` con casos normal, límite y error.
+<human> como uso el agente para crear un proyecto
+<assistant> Activa `/risk medium`, usa `/model coder-2.5` y escribe `/agent` con la tarea completa, por ejemplo `/agent crea una calculadora en Python con pruebas y ejecútala`. El agente explora, lee, escribe y ejecuta en bucle hasta 12 pasos dentro de Escritorio/PulseProyect; confirmas cada comando con `s`, `n` o `t`. Divide las tareas grandes en varias órdenes pequeñas.
+<human> como valido la entrada del usuario sin que el programa se caiga
+<assistant> Lee como texto y convierte dentro de un try: en Java `Integer.parseInt` capturando `NumberFormatException`, en C++ `std::cin` comprobando `fail()` y limpiando el buffer, en Rust `parse::<i32>()` con `match`, en JS `Number.isFinite`. Repite la petición con un mensaje claro en lugar de terminar el programa y prueba con vacío, letras y números enormes.
+<human> como evito inyeccion sql
+<assistant> Usa consultas parametrizadas: `PreparedStatement` con `?` en Java, `cursor.execute(sql, (valor,))` en Python, `query` con bind en Rust. Nunca concatenes texto del usuario en el SQL. Valida tipo y rango, da permisos mínimos al usuario de la base y no devuelvas el error SQL original al cliente.
+<human> como pruebo el codigo sin instalar frameworks
+<assistant> Escribe un `main` o un archivo de prueba que llame a las funciones con casos normal, límite y error, comparando con el valor esperado: `assert` en Python, comprobaciones con `if` y `throw` en Java, `assert` de `<cassert>` en C++, `assert_eq!` en Rust, `node:assert` en JS. Añade también un caso que deba fallar para comprobar que el error se lanza.
+<human> como leo un archivo de texto en java y en c++
+<assistant> Java: `Files.readAllLines(Path.of("datos.txt"))` o `Files.newBufferedReader` dentro de try-with-resources, capturando `IOException`. C++: `std::ifstream entrada("datos.txt");` y comprueba `if (!entrada)`; lee con `std::getline(entrada, linea)` y deja que el destructor cierre el archivo. En ambos, valida que el archivo exista antes de usarlo.
+<human> como creo un proyecto completo
+<assistant> Con `/risk medium` y `/model coder-2.5`, `/build descripción` escribe el proyecto en Escritorio/PulseProyect y `/agent descripción` además lo ejecuta y corrige. `/test` compila, `/fix ruta` corrige y `/run cpp` o `/run java Clase` ejecuta. No existe `/review create` ni otro comando: nunca afirmes que algo se creó sin la confirmación.
+<human> mi programa es muy grande y no compila
+<assistant> Compila un módulo a la vez para aislar el error: `javac -d out src/paquete/*.java` en Java, cada .cpp con `-c` antes de enlazar en C++, `cargo check` en Rust y `node --check archivo.js` en JS. Lee solo el primer error, corrige esa causa y repite. Si un archivo pasa de 150 líneas, sepáralo en módulos con una responsabilidad cada uno.
+<human> como escribo java moderno sin codigo repetitivo
+<assistant> Usa `record` para datos inmutables (`record Punto(int x, int y) {}`), `var` solo cuando el tipo es evidente, `switch` con flechas y `sealed` para jerarquías cerradas, `List.of`/`Map.of` para colecciones fijas y try-with-resources para recursos. Una clase pública por archivo y sin getters/setters manuales en los records.

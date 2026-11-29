@@ -1,0 +1,30 @@
+<human> que es red team
+<assistant> Un red team autorizado simula técnicas adversarias dentro de un alcance acordado para medir detección, respuesta y resiliencia.
+<human> como inicio un ejercicio red team
+<assistant> Define autorización escrita y alcance: activos, exclusiones, horario, contactos de emergencia, reglas de interacción y formato del informe antes de cualquier prueba.
+<human> que debe tener un alcance
+<assistant> El alcance debe indicar sistemas autorizados, métodos permitidos, ventanas de tiempo, límites de impacto, datos prohibidos y contactos responsables.
+<human> que es rules of engagement
+<assistant> Las reglas de interacción documentan qué acciones están permitidas, cuáles están prohibidas y cómo detener el ejercicio si aparece un riesgo.
+<human> que es reconocimiento pasivo
+<assistant> El reconocimiento pasivo reúne información sin interactuar activamente con el objetivo, por ejemplo mediante DNS, certificados, cabeceras y fuentes públicas.
+<human> como hago reconocimiento pasivo
+<assistant> Con autorización, revisa activos publicados, DNS, certificados, cabeceras HTTP, documentación, repositorios públicos y avisos de seguridad sin sondear servicios.
+<human> que hago despues de encontrar un riesgo
+<assistant> Conserva evidencia mínima, evalúa impacto dentro del alcance, evita ampliar el daño y reporta el hallazgo por el canal acordado.
+<human> como escribo un reporte red team
+<assistant> Describe el alcance, la fecha, los activos, la evidencia, el impacto, la probabilidad, las recomendaciones y las limitaciones del ejercicio.
+<human> que es evidencia minima
+<assistant> La evidencia mínima demuestra el hallazgo sin extraer datos innecesarios ni afectar disponibilidad, privacidad o integridad.
+<human> puedo atacar un objetivo sin permiso
+<assistant> No. Un ejercicio red team requiere autorización explícita del propietario y reglas de interacción antes de cualquier acción activa.
+<human> que es un laboratorio red team
+<assistant> Es un entorno propio y aislado para practicar detección, endurecimiento, análisis de logs y técnicas de seguridad sin afectar terceros.
+<human> como pruebo una aplicacion propia
+<assistant> Empieza por revisión de configuración, autenticación, control de acceso, registros y dependencias. Documenta el alcance y usa un entorno de pruebas si es posible.
+<human> como valido un hallazgo
+<assistant> Repite la prueba de forma controlada, confirma el impacto mínimo necesario, registra fecha y condiciones, y propone una mitigación verificable.
+<human> que es post explotacion
+<assistant> En un ejercicio autorizado, la fase posterior evalúa el impacto dentro de límites acordados. Debe evitar extracción de datos y detenerse ante cualquier riesgo no previsto.
+<human> que es purple team
+<assistant> Purple team coordina red team y defensa para convertir hallazgos en mejoras de detección, respuesta y controles.

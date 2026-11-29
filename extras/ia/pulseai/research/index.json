@@ -1,0 +1,1196 @@
+[
+  {
+    "topic": "OWASP Top 10",
+    "file": "20261127-213726-owasp-top-10.md",
+    "created": "2026-11-27T21:37:26.832815+00:00",
+    "sources": [
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10 - OWASP Foundation",
+        "url": "https://owasp.org/projects/top-ten",
+        "snippet": "The OWASP Top 10 is the reference standard for the most critical web application security risks. Adopting the OWASP Top 10 is perhaps the most effective first step towards changing your software…"
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10 - OWASP Developer Guide",
+        "url": "https://devguide.owasp.org/en/02-foundations/05-top-ten/",
+        "snippet": "OWASP Foundation Developer Guide project OWASP Top 10 The OWASP Top Ten is a very well known list of web application security risks, and is included by the OWASP Software Assurance Maturity Model (SAMM) in the Education & Guidance practice within the Governance business function. Overview ¶ The OWASP Top 10 Web Application Security Risks project is probably the most well known security ..."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10:2021",
+        "url": "https://top10.owasp.org/2021/index.html",
+        "snippet": "The OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security risks to web applications."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10 for Agentic Applications for 2026",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "snippet": "The OWASP Top 10 for Agentic Applications 2026 is a globally peer-reviewed framework that identifies the most critical security risks facing autonomous and agentic AI systems. Developed through extensive collaboration with more than 100 industry experts, researchers, and practitioners, the list provides practical, actionable guidance to help organizations secure AI agents that plan, act, and ..."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP MCP Top 10",
+        "url": "https://owasp.org/projects/mcp-top-10",
+        "snippet": "This OWASP Top 10 for MCP outlines the most critical security concerns arising in the lifecycle of MCP-enabled systems—spanning from model misbinding, context spoofing, and prompt-state manipulation to insecure memory references and covert channel abuse."
+      }
+    ]
+  },
+  {
+    "topic": "OWASP Top 10",
+    "file": "20261127-213733-owasp-top-10.md",
+    "created": "2026-11-27T21:37:33.651310+00:00",
+    "sources": [
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10 - OWASP Foundation",
+        "url": "https://owasp.org/projects/top-ten",
+        "snippet": "The OWASP Top 10 is the reference standard for the most critical web application security risks. Adopting the OWASP Top 10 is perhaps the most effective first step towards changing your software…"
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10 - OWASP Developer Guide",
+        "url": "https://devguide.owasp.org/en/02-foundations/05-top-ten/",
+        "snippet": "OWASP Foundation Developer Guide project OWASP Top 10 The OWASP Top Ten is a very well known list of web application security risks, and is included by the OWASP Software Assurance Maturity Model (SAMM) in the Education & Guidance practice within the Governance business function. Overview ¶ The OWASP Top 10 Web Application Security Risks project is probably the most well known security ..."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP GenAI LLM Top 10 2026 - OWASP Gen AI Security Project",
+        "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+        "snippet": "OWASP Top 10 for LLM Applications 2026 is the latest community-driven guide to the most critical security risks facing applications powered by large language models. Developed by hundreds of AI security experts, this edition introduces updated rankings, expanded threat coverage, and new research grounded in thousands of real-world AI security incidents. The guide provides practical […]"
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10 for Agentic Applications for 2026",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "snippet": "The OWASP Top 10 for Agentic Applications 2026 is a globally peer-reviewed framework that identifies the most critical security risks facing autonomous and agentic AI systems. Developed through extensive collaboration with more than 100 industry experts, researchers, and practitioners, the list provides practical, actionable guidance to help organizations secure AI agents that plan, act, and ..."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10:2021",
+        "url": "https://top10.owasp.org/2021/index.html",
+        "snippet": "The OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security risks to web applications."
+      }
+    ]
+  },
+  {
+    "topic": "OWASP Top 10",
+    "file": "20261127-213923-owasp-top-10.md",
+    "created": "2026-11-27T21:39:23.796431+00:00",
+    "sources": [
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10 - OWASP Foundation",
+        "url": "https://owasp.org/projects/top-ten",
+        "snippet": "The OWASP Top 10 is the reference standard for the most critical web application security risks. Adopting the OWASP Top 10 is perhaps the most effective first step towards changing your software…"
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10 - OWASP Developer Guide",
+        "url": "https://devguide.owasp.org/en/02-foundations/05-top-ten/",
+        "snippet": "OWASP Foundation Developer Guide project OWASP Top 10 The OWASP Top Ten is a very well known list of web application security risks, and is included by the OWASP Software Assurance Maturity Model (SAMM) in the Education & Guidance practice within the Governance business function. Overview ¶ The OWASP Top 10 Web Application Security Risks project is probably the most well known security ..."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP GenAI LLM Top 10 2026 - OWASP Gen AI Security Project",
+        "url": "https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/",
+        "snippet": "OWASP Top 10 for LLM Applications 2026 is the latest community-driven guide to the most critical security risks facing applications powered by large language models. Developed by hundreds of AI security experts, this edition introduces updated rankings, expanded threat coverage, and new research grounded in thousands of real-world AI security incidents. The guide provides practical […]"
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10:2021",
+        "url": "https://top10.owasp.org/2021/index.html",
+        "snippet": "The OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security risks to web applications."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "OWASP Top 10 for Agentic Applications for 2026",
+        "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+        "snippet": "The OWASP Top 10 for Agentic Applications 2026 is a globally peer-reviewed framework that identifies the most critical security risks facing autonomous and agentic AI systems. Developed through extensive collaboration with more than 100 industry experts, researchers, and practitioners, the list provides practical, actionable guidance to help organizations secure AI agents that plan, act, and ..."
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "What is the difference between OWASP Top 10 and OWASP Top 10 API",
+        "url": "https://security.stackexchange.com/questions/270709/what-is-the-difference-between-owasp-top-10-and-owasp-top-10-api",
+        "snippet": "Etiquetas: api, rest, owasp-top-ten"
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "OWASP Top 10? How about OWASP Top 1000?",
+        "url": "https://security.stackexchange.com/questions/16731/owasp-top-10-how-about-owasp-top-1000",
+        "snippet": "Etiquetas: appsec, owasp-top-ten"
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "owasp top 10 2017 automation",
+        "url": "https://security.stackexchange.com/questions/188033/owasp-top-10-2017-automation",
+        "snippet": "Etiquetas: web-application, known-vulnerabilities, risk-management, vulnerability-assessment"
+      },
+      {
+        "provider": "Hacker News",
+        "title": "OWASP Top 10 2021",
+        "url": "https://owasp.org/Top10/",
+        "snippet": ""
+      },
+      {
+        "provider": "Hacker News",
+        "title": "The OWASP Top 10 is killing me",
+        "url": "https://insights.hpe.com/content/hpe-nxt/en/articles/2017/10/the-owasp-top-10-is-killing-me-and-killing-you.html",
+        "snippet": ""
+      },
+      {
+        "provider": "Hacker News",
+        "title": "OWASP top 10 change visualization from 2004 to now",
+        "url": "https://public.flourish.studio/visualisation/7574790/",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "topic": "red team rules of engagement",
+    "file": "20261127-215438-red-team-rules-of-engagement.md",
+    "created": "2026-11-27T21:54:38.333563+00:00",
+    "sources": [
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "ROE Template | Red Team Guide",
+        "url": "https://redteam.guide/docs/Templates/roe_template/",
+        "snippet": "Red Team Rules of Engagement [ Company Name and Logo ] i♥redteams, Inc. [ TARGET NAME / CUSTOMER ] ABC Industries, Inc. [ DATE ] December 2018 Executive Summary The Rules of Engagement (ROE) document the approvals, authorizations, and critical implementation issues necessary to execute the engagement. Signing of the ROE constitutes acknowledgement and approval of the customer, system owner ..."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "Red Team Rules of Engagement | The GitLab Handbook",
+        "url": "https://handbook.gitlab.com/handbook/security/security-operations/red-team/how-we-operate/rules-of-engagement/",
+        "snippet": "Red Team Rules of Engagement This page outlines the general rules that apply to all work conducted by the Red Team. Individual operations may include additional rules defined during planning stages. Please refer to our general handbook page to learn more about our team and what we do. Systems in Scope General Systems Some systems require special approval from GitLab legal before accessing ..."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "Rules of Engagement (ROE) Planning | Red Team Guide",
+        "url": "https://redteam.guide/docs/checklists/roe-planning/",
+        "snippet": "The Rules of Engagement establish the responsibility, relationship, and guidelines between the Red Team, the network owner, the system owner, and any stakeholders required for engagement execution."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "Red Team Rules of Engagement (RoE): A Comprehensive Checklist & Guide",
+        "url": "https://www.cobalt.io/learning-center/red-team-rules-of-engagement-comprehensive-checklist",
+        "snippet": "Explore the essential Rules of Engagement for red teaming to ensure a secure, effective offensive security process while protecting both parties involved."
+      },
+      {
+        "provider": "DuckDuckGo Lite",
+        "title": "Rules of Engagement | CyberSecurityUP/Red-Team-Management | DeepWiki",
+        "url": "https://deepwiki.com/CyberSecurityUP/Red-Team-Management/8.3-rules-of-engagement",
+        "snippet": "Rules of Engagement Relevant source files Purpose and Scope This document provides guidelines and templates for creating comprehensive Rules of Engagement (RoE) for red team operations. The Rules of Engagement serve as a formal agreement between the red team and the target organization, defining the parameters, limitations, and expectations for security assessments. For details on reporting ..."
+      }
+    ]
+  },
+  {
+    "topic": "polygel y acrilico",
+    "file": "20261128-011110-polygel-y-acrilico.md",
+    "created": "2026-11-28T01:11:10.252222+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Polygel vs Acrílico: diferencias, ventajas y cuál elegir",
+        "url": "https://magneticnail.es/blog-de-unas/polygel-vs-acrilico/",
+        "snippet": "Ambos son muy resistentes. El Acrílico destaca por su dureza, mientras que el Polygel combina resistencia con una mayor flexibilidad, lo que puede ayudar a ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Polygel vs acrílico: diferencias, ventajas y cuál elegir — 2026",
+        "url": "https://virginiafalcaostudio.com/blog/polygel-vs-acrilico/",
+        "snippet": "Polygel y acrílico se confunden a menudo. Te explicamos sus diferencias reales: composición, peso, duración, daño a la uña y precio. Guía técnica para decidir."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Comparativa entre acrílico tradicional y polygel - We School",
+        "url": "https://we-school.es/comparativa-entre-acrilico-tradicional-y-polygel/",
+        "snippet": "Cada uno tiene sus ventajas y desventajas, y en este artículo vamos a realizar una comparativa exhaustiva entre ambos para ayudarte a decidir cuál se adapta mejor a tus necesidades y preferencias."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Gel, Acrílicas y Polygel: Guía Técnica Completa",
+        "url": "https://adrianbeauty.com/guia/gel-acrilicas-polygel",
+        "snippet": "Gel, acrílicas y polygel son los tres sistemas de construcción de uñas más utilizados en centros de estética, pero funcionan de manera completamente distinta a nivel químico."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Acrílico, polygel y rubber: diferencias y cuál elegir",
+        "url": "https://rafaelasnails.com/blog/acrilico-polygel-rubber-diferencias",
+        "snippet": "¿Acrílico, polygel o base rubber? Te explicamos las diferencias, ventajas y para quién es cada técnica de uñas, para que elijas la ideal para ti."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Acrílico vs polygel: ¿cuál es la mejor opción para tus uñas?",
+        "url": "https://www.aquabellezaspa.com/blog/nails/acrilico-vs-polygel-unas/",
+        "snippet": "Descubre las diferencias clave entre uñas acrílicas y polygel, cuándo elegir cada una y qué esperar del proceso. Guía práctica de acrílico vs polygel uñas."
+      }
+    ]
+  },
+  {
+    "topic": "c++ documentacion completa",
+    "file": "20261128-013206-c-documentacion-completa.md",
+    "created": "2026-11-28T01:32:06.947841+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Documentos de C++: inicio, tutoriales y referencias. | Microsoft Learn",
+        "url": "https://learn.microsoft.com/es-es/cpp/cpp/?view=msvc-170",
+        "snippet": "Documentación de C++ ; Información sobre C++ en Visual Studio. Descargar · Aquí está otra vez C++: C++ moderno · Ejemplos y archivo de ejemplo ; Novedades de C++ ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Documentación de Microsoft C/C++ | Microsoft Learn",
+        "url": "https://learn.microsoft.com/es-es/cpp/?view=msvc-170",
+        "snippet": "Lenguajes y plataformas · C++ · C · Ensamblador de Microsoft · C++/CX para Windows Runtime · C++/CLI para .NET · Biblioteca de plantillas activas (ATL) · Clases ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Documentación de C++ - Coddy Tech",
+        "url": "https://coddy.tech/docs/es/cpp",
+        "snippet": "Referencia concisa y basada en ejemplos de C++. Lee el concepto, mira el código y practícalo en un recorrido de Coddy. Qué es C++ Qué es realmente C++, por qué se compila directamente a código máquina nativo y los tipos de software de alto rendimiento que se construyen con él."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ estándar - UPM[Blogs]",
+        "url": "https://blogs.upm.es/miguelhernando/wp-content/uploads/sites/734/2022/11/libroC2020conPortada.pdf",
+        "snippet": "Antes de ver un ejemplo completo se verá en primer lugar como se ha previsto en C++ la ... Este archivo se encuentra en todos los PC como primer archivo en el ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Programación con Visual C++ - Monografias.com - UCO",
+        "url": "https://www.uco.es/~el1movim/documentos/manuales_docente/Tutorial%20Visual%20C++%206.0/Programaci%C3%B3n%20con%20Visual%20C++%20-%20Monografias_com.htm",
+        "snippet": "Programación con VISUAL C++ ; 7.2. Las clases básicas para interfaz de usuario ; 7.2.1. La clase CWinApp ; 7.2.2. El interfaz Documento/Vista ; 7.2.3. La ventana ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "FUNDAMENTOS B´ASICOS DE PROGRAMACI´ON EN C++",
+        "url": "https://www4.ujaen.es/~fmartin/apuntesC++.pdf",
+        "snippet": "curiosa, en el nombre del lenguaje C++ se utiliza el operador ++ para indicar que C++ es ... o 'F'—y código de registro—1 para los registrados en la ciudad de ..."
+      },
+      {
+        "provider": "Hacker News",
+        "title": "Uber is Hiring",
+        "url": "https://news.ycombinator.com/item?id=6208068",
+        "snippet": "Uber is looking for engineers!Do you like our service and want to bring them to the next level? Do you have a beef with our app and want to fix it? Then you should apply to join our team. We are ambitious, engaged and excited about disrupting the transportation industry across the world. Not just another social web app: we are moving real assets and real people around their cities.Requirements:Excellent coding skill and understanding of distributed systems Experience of the full web technology s"
+      },
+      {
+        "provider": "Hacker News",
+        "title": "Ask HN: How do I learn software engineering and transition to building products?",
+        "url": "https://news.ycombinator.com/item?id=47912500",
+        "snippet": "Before asking my questions, I’d like to share a bit of my background.I am a 33-year-old developer living in South Korea. I work mostly in the industrial sector, far from major IT hubs, so I rarely have people around me to discuss programming with or to review my code.My career isn’t \"strong\" in the traditional sense. Most of my work has been practical B2B freelancing: PLC/ladder-based control systems for factory equipment, desktop applications using WinForms and occasionally WPF, and small-scale"
+      },
+      {
+        "provider": "Hacker News",
+        "title": "*FULL* HTTP/WebSocket Server Framework, C++11 Header-Only, Beast and Boost.Asio",
+        "url": "https://news.ycombinator.com/item?id=14576779",
+        "snippet": "The Beast library now offers a complete server framework as an example you can build and run: https://github.com/vinniefalco/Beast/tree/master/example/server-frameworkIts got these features:* Comes with a WebSocket echo port handler (sync and async)* Comes with an HTTP port handler (sync and async)* Configurable PortHandler concept for user-defined behaviorsCreate your own \"ports\" by writing a class to take ownership of sockets from incoming connections, plug it in to the server framework, and t"
+      }
+    ]
+  },
+  {
+    "topic": "como hablar con un humano para ias",
+    "file": "20261128-015046-como-hablar-con-un-humano-para-ias.md",
+    "created": "2026-11-28T01:50:46.475032+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "ChatGPT Voz: habla con la IA sin usar las manos",
+        "url": "https://chatgpt.com/es-ES/features/voice/",
+        "snippet": "Habla con ChatGPT sin usar las manos. Aprende algo nuevo, comparte lo que te ronda por la cabeza, intercambia ideas, obtén consejos prácticos o practica idiomas."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Gemini Live: pregunta a la IA de la forma que quieras",
+        "url": "https://gemini.google/es/overview/gemini-live/?hl=es",
+        "snippet": "Usa Gemini, tu asistente de IA conversacional, y alterna fácilmente entre hablar y escribir ... chat para que puedas alternar entre hablar y escribir sin perder ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "IA Chat de Voz en Español - Apps en Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.KalromSystems.VoiceChatGPT&hl=es_CR",
+        "snippet": "IA Chat de voz: Open Wisdom es un bot de IA (inteligencia artificial en Español) que funciona con tecnología ChatGPT y responderá a cualquiera de sus ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Cómo iniciar un chat con Meta AI | Servicio de ayuda de Meta",
+        "url": "https://www.meta.com/es-es/help/artificial-intelligence/943942350800511/",
+        "snippet": "Las respuestas de una IA podrían ser incorrectas o inapropiadas, por lo que no deben utilizarse para tomar decisiones importantes. Meta utiliza tus ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Gliglish · Aprende idiomas hablando con IA",
+        "url": "https://gliglish.com/intl/es",
+        "snippet": "Gliglish te habla como una persona real. Además, haz clic en cualquier palabra para repetirla y aprender cómo se pronuncia. Escucha audio en todas partes."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Asistente de IA todo en uno para chat, escritura e ... - Monica",
+        "url": "https://monica.im/es",
+        "snippet": "Usa los principales modelos de IA en un solo lugar para chatear, escribir, traducir, investigar y crear con Monica en la web, en extensiones de navegador, ..."
+      },
+      {
+        "provider": "Hacker News",
+        "title": "The User Experience field is wrong. Please, read me",
+        "url": "https://news.ycombinator.com/item?id=24326605",
+        "snippet": "Desde hace unos días me pregunto sobre la experiencia del usuario y los problemas que nadie ve en este campo. Me pregunté por qué vemos la relación entre el usuario y la tecnología como algo humano-máquina pero no humano-humano. Puede parecer una tontería, pero comprenderá lo que quiero decir. No debemos interpretar lo que nos ofrece un dispositivo electrónico como un servicio, sino como un favor que nos hace un amigo. Es posible que las personas no lo entiendan de esa manera, pero probablemente"
+      }
+    ]
+  },
+  {
+    "topic": "diccionario completo para hablar con un humano",
+    "file": "20261128-015111-diccionario-completo-para-hablar-con-un-humano.md",
+    "created": "2026-11-28T01:51:11.137939+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Diccionario español online - DELE Ahora",
+        "url": "https://deleahora.com/diccionario",
+        "snippet": "Diccionario español online gratis: Definiciones, ejemplos de uso, sinónimos ... hablar • hacer • hacia • hasta • hecho • hijo • hola • hombre • hora ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Diccionario español - Apps en Google Play",
+        "url": "https://play.google.com/store/apps/details?id=livio.pack.lang.es_ES&hl=es_419",
+        "snippet": "El diccionario español explica el significado de palabras en español, sobre la base de Wikcionario español. Interfaz de usuario sencilla y funcional."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Diccionario-de-psicologia.pdf - Vértices Psicólogos",
+        "url": "http://www.verticespsicologos.com/sites/default/files/Diccionario-de-psicologia.pdf",
+        "snippet": "Una persona con estado de ánimo elevado puede decir que se siente «arriba ... completo por una enfermedad médica o neurológica ni por los efectos directos de."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Glosario para entender cómo hablan los y las jóvenes de la",
+        "url": "https://fad.es/planetajoven/glosario-para-entender-como-hablan-los-y-las-jovenes-de-la-generacion-z/",
+        "snippet": "25 abr 2024 ... Aceptamos que este glosario será considerado por la Generación Z como cringe, es decir, que da grima o vergüenza ajena leer a personas mayores ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "23 palabras que puedes aprender ahora mismo para parecer más ...",
+        "url": "https://verne.elpais.com/verne/2015/06/22/articulo/1434956797_091835.html",
+        "snippet": "30 jun 2015 ... Nuestro diccionario ¿es sexista, racista, misógino? El pan no engorda ... Buen humor, buen temple de una persona. 18. Satis. Vacación ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Diccionario de mensajes de texto y jerga - Internet Matters",
+        "url": "https://www.internetmatters.org/es/resources/text-dictionary/",
+        "snippet": "Elija una letra para encontrar la definición de palabras o abreviaturas utilizadas en línea. A B C D E F G H I J K L M N O P Q R S T U V W X Y Z # Emojis ..."
+      }
+    ]
+  },
+  {
+    "topic": "psicologia humana profesional",
+    "file": "20261128-015519-psicologia-humana-profesional.md",
+    "created": "2026-11-28T01:55:19.644565+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "La Psicología Humanista: Un Enfoque Centrado en las Personas - VIU",
+        "url": "https://www.universidadviu.com/es/actualidad/nuestros-expertos/la-psicologia-humanista-teoria-y-principios-terapeuticos",
+        "snippet": "22 sept 2023 ... Se enfoca en los aspectos positivos de la persona, como el deseo de bienestar, crecimiento y desarrollo personal. Énfasis en el bienestar ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Ramas de la psicología: las principales especialidades - UNIR",
+        "url": "https://www.unir.net/revista/salud/ramas-psicologia/",
+        "snippet": "13 ago 2024 ... Aunque estas son las áreas con una mayor demanda de profesionales en la actualidad y las que se perfilan como las de más futuro, la evolución de ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Ramas de la psicología: áreas, funciones y salidas profesionales",
+        "url": "https://ufpcanarias.com/blog/ramas-psicologia/",
+        "snippet": "27 may 2026 ... La psicología es una disciplina fundamental para comprender la mente humana, y su importancia ha crecido en las últimas décadas por su ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Las 16 ramas (o campos) de la Psicología",
+        "url": "https://psicologiaymente.com/psicologia/ramas-campos-psicologia",
+        "snippet": "9 nov 2026 ... Encuentra los mejores profesionales cerca de ti · 6. Psicología forense · 7. Psicología de la educación y del desarrollo · 8. Psicología del ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "La Psicología del Comportamiento Humano: Un Vistazo General",
+        "url": "https://www.eugeniaporcaralmelapsicologa.com/la-psicologia-del-comportamiento-humano-un-vistazo-general",
+        "snippet": "17 sept 2024 ... El conocimiento de la psicología del comportamiento también es útil en el ámbito profesional, especialmente en áreas como la educación, el ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "15 tipos de psicología y sus salidas profesionales - Indeed",
+        "url": "https://es.indeed.com/orientacion-laboral/buscar-trabajo/tipos-psicologia",
+        "snippet": "20 mar 2025 ... Se aplica al análisis del comportamiento en el lugar de trabajo. Sus tareas incluyen seleccionar personal, diseñar planes de formación, ..."
+      }
+    ]
+  },
+  {
+    "topic": "como manipular a alguien",
+    "file": "20261128-015600-como-manipular-a-alguien.md",
+    "created": "2026-11-28T01:56:00.240291+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Las 9 técnicas de manipulación más comunes: ¿Cómo identificarlas?",
+        "url": "https://www.mundopsicologos.com/articulos/las-9-tecnicas-de-manipulacion-mas-comunes-como-identificarlas",
+        "snippet": "La mejor forma de defenderte de la manipulación psicológica es saber cuáles son las principales técnicas de este tipo de abuso. Descubre cuáles son las más comunes y cómo afrontarlas. Aunque no seamos conscientes, todos hemos usado la manipulación en un momento u otro."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Manipulación: Conoce las técnicas más frecuentes",
+        "url": "https://epsibapsicologia.es/manipulacion-conoce-las-tecnicas-mas-frecuentes/",
+        "snippet": "7 may 2024 ... La proyección como técnica de manipulación se da cuando la persona manipuladora acusa a la víctima de comportamientos o sentimientos que en ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "5 técnicas de manipulación que nos afectan y que usamos",
+        "url": "https://psicologiaymente.com/social/tecnicas-de-manipulacion",
+        "snippet": "28 oct 2026 ... Quien manipula con la culpa hace que sientas que eres responsable de su malestar, de sus decisiones o de sus fracasos. Imagina a alguien que, ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Técnicas de manipulación para dummies: Identifícalas y protégete",
+        "url": "https://iratxelopezpsicologia.com/tecnicas-de-manipulacion/",
+        "snippet": "12 nov 2024 ... Al mostrarse como alguien que sufre o ha sido tratado injustamente, el manipulador desvía la atención de su comportamiento inapropiado y obliga ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Manipulación psicológica o mental: combate al manipulador emocional",
+        "url": "https://elpradopsicologos.es/blog/manipulacion-psicologica-manipulador-emocional/",
+        "snippet": "20 feb 2026 ... Las personas manipuladoras utilizan estrategias para manipular tus emociones. Conoce sus técnicas para evitar su manipulación psicológica y ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Todas Las Técnicas De Manipulación Explicadas En 19 Minutos",
+        "url": "https://www.youtube.com/watch?v=2F88EQYYtYw",
+        "snippet": "12 mar 2025 ... ... personas con más éxito no son las más inteligentes, talentosas ni mejor conectadas. Son las que saben comunicar. Llevo una década dedicado a ..."
+      }
+    ]
+  },
+  {
+    "topic": "c++",
+    "file": "20261128-022227-c.md",
+    "created": "2026-11-28T02:22:27.904115+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Latest Supported Visual C++ Redistributable Downloads",
+        "url": "https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170",
+        "snippet": "A Visual C++ Redistributable installs Microsoft C and C++ Runtime libraries. Many applications built by using Microsoft Visual C++ (MSVC) Build Tools require these libraries."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ - Wikipedia, la enciclopedia libre",
+        "url": "https://es.wikipedia.org/wiki/C%2B%2B",
+        "snippet": "C++ ... C++ es un lenguaje de programación diseñado en 1979 por Bjarne Stroustrup. La intención de su creación fue extender al lenguaje de programación C y añadir ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Operadores de igualdad: == y != | Microsoft Learn",
+        "url": "https://learn.microsoft.com/es-es/cpp/cpp/equality-operators-equal-equal-and-exclpt-equal?view=msvc-170",
+        "snippet": "Sintaxis y uso de los operadores del lenguaje de C++ estándar igual a y no igual a."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/C%2B%2B",
+        "snippet": "The C++ programming language was initially standardized in 1998 as ISO/IEC 14882:1998, which was then amended by the C++03, C++11, C++14, C++17, and C++20 standards. The next C++23 standard superseded these with new features and an enlarged standard library."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Visual C++ Redistributable para Visual Studio 2015",
+        "url": "https://www.microsoft.com/es-es/download/details.aspx?id=48145",
+        "snippet": "Los paquetes de Visual C++ Redistributable instalan los componentes de tiempo de ejecución de las bibliotecas de Visual C++. Dichos componentes son necesarios para ejecutar las aplicaciones de C++ desarrolladas con Visual Studio 2015 y se vinculan dinámicamente a las bibliotecas de Visual C++."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Online C++ Compiler - online editor",
+        "url": "https://www.onlinegdb.com/online_c++_compiler",
+        "snippet": "OnlineGDB is online IDE with C++ compiler. Quick and easy way to compiler c++ program online. It supports g++ compiler for c++."
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "C/C++ code injection",
+        "url": "https://security.stackexchange.com/questions/220359/c-c-code-injection",
+        "snippet": "Etiquetas: exploit, injection, c, c++"
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "Memory Corruption in C/C++",
+        "url": "https://security.stackexchange.com/questions/58597/memory-corruption-in-c-c",
+        "snippet": "Etiquetas: exploit"
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "Resource of malware source code written in C/C++",
+        "url": "https://security.stackexchange.com/questions/110300/resource-of-malware-source-code-written-in-c-c",
+        "snippet": "Etiquetas: malware"
+      },
+      {
+        "provider": "Hacker News",
+        "title": "Llama.cpp: Port of Facebook's LLaMA model in C/C++, with Apple Silicon support",
+        "url": "https://github.com/ggerganov/llama.cpp",
+        "snippet": ""
+      },
+      {
+        "provider": "Hacker News",
+        "title": "KABOOM in 180 lines of bare C++",
+        "url": "https://github.com/ssloy/tinykaboom/wiki",
+        "snippet": ""
+      },
+      {
+        "provider": "Hacker News",
+        "title": "Comparing the Same Project in Rust, Haskell, C++, Python, Scala and OCaml",
+        "url": "http://thume.ca/2019/04/29/comparing-compilers-in-rust-haskell-c-and-python/",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "topic": "https://cppreference.com",
+    "file": "20261128-022404-https-cppreference-com.md",
+    "created": "2026-11-28T02:24:04.115448+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "cppreference.com",
+        "url": "https://cppreference.com/",
+        "snippet": "C and C++ reference · Program utilities · Variadic functions · Diagnostics library · Dynamic memory management · Strings library · Date and time library."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ reference - cppreference.com",
+        "url": "https://cppreference.com/cpp",
+        "snippet": "Preprocessor − Comments ASCII chart Basic concepts Keywords Names (lookup) Types (fundamental types) The main function Modules (C++20) Contracts (C++26) Expressions Value categories Evaluation order Operators (precedence) Conversions − Literals Constant expressions Statements if − switch for − range- for (C++11) while − do - while Declarations − Initialization Functions − ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "cppreference.com",
+        "url": "https://es.cppreference.com/",
+        "snippet": "Referencia de C y C++ · Apoyo de tipos · Funciones de programa · Funciones variádicas · Gestión de errores · Gestión de memoria dinámica · Funciones de fecha y ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "cppreference.com",
+        "url": "https://es.cppreference.com/P%C3%A1gina_principal",
+        "snippet": "Palabras clave − Preprocesador Juego de caracteres ASCII Conceptos básicos Comentarios Nombres (búsqueda) Tipos (tipos fundamentales) La función main Expresiones Categorías de valor Orden de evaluación Operadores (precedencia) Conversiones − Literales Instrucciones if − switch for − for basado en rango (C++11) while − do - while Declaraciones − Inicialización Funciones − ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Referencia de C - cppreference.com",
+        "url": "https://es.cppreference.com/c",
+        "snippet": "Referencia de C · Funciones numéricas · Entrada/Salida · Apoyo de localización · Biblioteca de operaciones atómicas · Biblioteca de hilos (C11)."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C reference - cppreference.com",
+        "url": "https://en.cppreference.com/c",
+        "snippet": "C reference C"
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "Hints for safe passwords that are easy to remember",
+        "url": "https://security.stackexchange.com/questions/530/hints-for-safe-passwords-that-are-easy-to-remember",
+        "snippet": "Etiquetas: passwords, password-management"
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "Should we configure all devices to never request SSL 2.0, and reject it if offered?",
+        "url": "https://security.stackexchange.com/questions/734/should-we-configure-all-devices-to-never-request-ssl-2-0-and-reject-it-if-offer",
+        "snippet": "Etiquetas: cryptography, network, tls, attack-prevention, proxy"
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "What does a MCSE need to learn to be proficient regarding *nix security?",
+        "url": "https://security.stackexchange.com/questions/771/what-does-a-mcse-need-to-learn-to-be-proficient-regarding-nix-security",
+        "snippet": "Etiquetas: operating-systems, linux, logging, professional-education"
+      },
+      {
+        "provider": "Hacker News",
+        "title": "C++ Attribute: Likely, Unlikely",
+        "url": "https://en.cppreference.com/w/cpp/language/attributes/likely",
+        "snippet": ""
+      },
+      {
+        "provider": "Hacker News",
+        "title": "std::latch",
+        "url": "https://en.cppreference.com/w/cpp/thread/latch",
+        "snippet": ""
+      },
+      {
+        "provider": "Hacker News",
+        "title": "C++ Alternative Operator Representations",
+        "url": "https://en.cppreference.com/w/cpp/language/operator_alternative",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "topic": "https://hackingcpp.com",
+    "file": "20261128-022512-https-hackingcpp-com.md",
+    "created": "2026-11-28T02:25:12.671640+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Learn Contemporary C++ | Concise&Visual Examples | hacking C++",
+        "url": "https://hackingcpp.com/",
+        "snippet": "Learn up-to-date, idiomatic C++ with code examples, concise explanations, cheat sheets and infographics. -- Lerne aktuelles, idiomatisches C++ mit ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ Cheat Sheets & Infographics | hacking C++",
+        "url": "https://hackingcpp.com/cpp/cheat_sheets",
+        "snippet": "19 feb 2023 ... @hackingcpp RSS Feed About Privacy Home. Cheat Sheets & Infographics Cheat Sheets & Infographics Cheat Sheets. Standard Algorithms · Standard ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "A Comprehensive List of Educational C++ Videos in 2026",
+        "url": "https://hackingcpp.com/cpp/educational_videos",
+        "snippet": "What Is Variable Shadowing? (C++ Weekly) What is Negative Zero? (C++ Weekly) Your small integer operations are broken! What Are 'const' Member Functions? (C++ Weekly) Stop Using reinterpret_cast! (C++ Weekly) Stop Using const_cast! (C++ Weekly) What Are Callables? (C++ Weekly) What Are Higher Order Functions? (C++ Weekly)"
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ Beginner's Guide for Python/Java/... Programmers | hacking C++",
+        "url": "https://hackingcpp.com/cpp/beginners_guide",
+        "snippet": "A concise introduction and overview of modern C++ for people with a beginner-level programming background. Hierarchically organized chapters, short code examples, short explanations and infographics."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "hacking C++ - DEV Community",
+        "url": "https://dev.to/hackingcpp",
+        "snippet": "Learn contemporary C++ with code examples, concise explanations, cheat sheets and infographics. Germany Joined on Apr 26, 2021 https://hackingcpp.com."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Standard Library Containers - hacking C++",
+        "url": "https://hackingcpp.com/cpp/std/containers",
+        "snippet": "19 feb 2023 ... @hackingcpp RSS Feed About Privacy Home. Standard Library Containers Standard Containers std:: Containers. Sequence Containers · Associative ..."
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "Hints for safe passwords that are easy to remember",
+        "url": "https://security.stackexchange.com/questions/530/hints-for-safe-passwords-that-are-easy-to-remember",
+        "snippet": "Etiquetas: passwords, password-management"
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "Should we configure all devices to never request SSL 2.0, and reject it if offered?",
+        "url": "https://security.stackexchange.com/questions/734/should-we-configure-all-devices-to-never-request-ssl-2-0-and-reject-it-if-offer",
+        "snippet": "Etiquetas: cryptography, network, tls, attack-prevention, proxy"
+      },
+      {
+        "provider": "Security Stack Exchange",
+        "title": "What does a MCSE need to learn to be proficient regarding *nix security?",
+        "url": "https://security.stackexchange.com/questions/771/what-does-a-mcse-need-to-learn-to-be-proficient-regarding-nix-security",
+        "snippet": "Etiquetas: operating-systems, linux, logging, professional-education"
+      },
+      {
+        "provider": "Hacker News",
+        "title": "C++ Cheat Sheets",
+        "url": "https://hackingcpp.com/cpp/cheat_sheets.html",
+        "snippet": ""
+      },
+      {
+        "provider": "Hacker News",
+        "title": "East Const vs. Const West",
+        "url": "https://hackingcpp.com/cpp/design/east_vs_west_const.html",
+        "snippet": ""
+      },
+      {
+        "provider": "Hacker News",
+        "title": "{Fmt} Formatting and Printing Library",
+        "url": "https://hackingcpp.com/cpp/libs/fmt.html",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "topic": "C++ Core Guidelines isocpp",
+    "file": "20261128-022613-c-core-guidelines-isocpp.md",
+    "created": "2026-11-28T02:26:13.547108+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "C++ Core Guidelines - GitHub Pages",
+        "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+        "snippet": "This is a set of core guidelines for modern C++ (currently C++20 and C++17) taking likely future enhancements and ISO Technical Specifications (TSs) into account."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ Core Guidelines - GitHub Pages",
+        "url": "https://isocpp.github.io/CppCoreGuidelines/",
+        "snippet": "This site is copy of the C++ Core Guidelines rendered for easier browsing. As the text on this page is integrated manually you should refer to the C++ Core Guidelines repo for the most up-to-date version."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ Coding Standards (C++ Core Guidelines) - GitHub",
+        "url": "https://github.com/affaan-m/everything-claude-code/blob/main/.kiro/skills/cpp-coding-standards/SKILL.md",
+        "snippet": "Comprehensive coding standards for modern C++ (C++17/20/23) derived from the C++ Core Guidelines. Enforces type safety, resource safety, immutability, and ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ Core Guidelines (DeepWiki) - Context7",
+        "url": "https://context7.com/websites/deepwiki_isocpp_cppcoreguidelines",
+        "snippet": "hace 8 días ... C++ Core Guidelines is a collaborative set of rules for ... ### Makefile splitfile target invocation Source: https://deepwiki.com/isocpp ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "isocpp/CppCoreGuidelines: The C++ Core Guidelines : r/cpp - Reddit",
+        "url": "https://www.reddit.com/r/cpp/comments/3lf65k/isocppcppcoreguidelines_the_c_core_guidelines/",
+        "snippet": "18 sept 2015 ... You shouldn't need tools to write good code. You can \"write thread safe, statically checked, contract-based, with clear intent code\" in C++ ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "The Best Way to Learn from the ISOCPP C++ Core Guidelines and ...",
+        "url": "https://simplifycpp.org/articles/a0536/the-best-way-to-learn-from-the-isocpp-cpp-core-guidelines-and-apply-their-recommendations/",
+        "snippet": "The Best Way to Learn from the ISOCPP C++ Core Guidelines and Apply Their Recommendations · Start by understanding the main objectives of the guidelines, which ..."
+      },
+      {
+        "provider": "Hacker News",
+        "title": "C++ Core Guidelines",
+        "url": "https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md",
+        "snippet": ""
+      },
+      {
+        "provider": "Hacker News",
+        "title": "C++ Core Guidelines",
+        "url": "https://github.com/isocpp/CppCoreGuidelines",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "topic": "modern C++20 C++23 features reference",
+    "file": "20261128-023100-modern-c-20-c-23-features-reference.md",
+    "created": "2026-11-28T02:31:00.165284+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "C++23 Language Features and Reference Cards - C++ Stories",
+        "url": "https://www.cppstories.com/2024/cpp23_lang/",
+        "snippet": "Please notice that along with the new ref card you'll also get C++20 and C++17 language reference card that I initially published three years ago. With this \"package\" you'll quickly learn about all of the latest parts that Modern C++ acquired over the last few years."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Lost in Modern C++? This Feature Map Shows Where ... - Medium",
+        "url": "https://medium.com/towardsdev/modern-cpp-features-organized-by-use-case-cpp20-23-31386234dbbf",
+        "snippet": "14 abr 2026 ... A quick reference map of modern C++ features across C++20 and C++23, organized by use case. Bookmark this if you don't want to keep mentally ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++23 Library Features and Reference Cards - C++ Stories",
+        "url": "https://www.cppstories.com/2024/cpp23_lib/",
+        "snippet": "Please notice that along with the new ref card you'll also get C++20 and C++17 language reference card that I initially published three years ago. With this \"package\" you'll quickly learn about all of the latest parts that Modern C++ acquired over the last few years."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "A cheatsheet of modern C++ language and library features. · GitHub",
+        "url": "https://github.com/anthonycalandra/modern-cpp-features",
+        "snippet": "C++20 introduces the spaceship operator ( ) as a new way to write comparison functions that reduce boilerplate and help developers define clearer comparison ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Core Modern C++ Features (C++11 to C++23)",
+        "url": "https://simplifycpp.org/books/cpp/Modern_CPP_Handbooks_Book2_Core_Modern_CPP_Features_C++11_to_C++23_.pdf",
+        "snippet": "”C++20: The Complete Guide” by Nicolai M. Josuttis. • A detailed guide to C++20 features, including concepts, ranges, and coroutines. • Provides practical ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "cpp-pro • claude-skills • jeffallan - Tessl",
+        "url": "https://tessl.io/registry/skills/github/jeffallan/claude-skills/cpp-pro",
+        "snippet": "31 oct 2026 ... Reference Guide ; Modern C++ Features, references/modern-cpp.md, C++20/23 features, concepts, ranges, coroutines ; Template Metaprogramming ..."
+      }
+    ]
+  },
+  {
+    "topic": "C++ STL containers algorithms cppreference",
+    "file": "20261128-023150-c-stl-containers-algorithms-cppreference.md",
+    "created": "2026-11-28T02:31:50.060710+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Algorithms library - cppreference.com",
+        "url": "https://en.cppreference.com/cpp/algorithm",
+        "snippet": "The algorithms library defines functions for a variety of purposes (e.g., searching, sorting, counting, manipulating) that operate on ranges of elements."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Containers library - cppreference.com",
+        "url": "https://en.cppreference.com/cpp/container",
+        "snippet": "The Containers library is a generic collection of class templates and algorithms that allow programmers to easily implement common data structures like ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Containers library - cppreference.com",
+        "url": "https://cppreference.com/cpp/container",
+        "snippet": "The Containers library is a generic collection of class templates and algorithms that allow programmers to easily implement common data structures like queues, lists and stacks."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "std::list - cppreference.com",
+        "url": "https://en.cppreference.com/cpp/container/list",
+        "snippet": "std::list meets the requirements of Container, AllocatorAwareContainer, SequenceContainer and ReversibleContainer. All member functions of std::list are constexpr: it is possible to create and use std::list objects in the evaluation of a constant expression."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Containers - CPlusPlus.com",
+        "url": "https://cplusplus.com/reference/stl/",
+        "snippet": "Two class templates share certain properties with containers, and are sometimes classified with them: bitset and valarray. This is a comparison chart with the different member functions present on each of the different containers:"
+      },
+      {
+        "provider": "SearXNG",
+        "title": "std::set - cppreference.com",
+        "url": "https://en.cppreference.com/cpp/container/set",
+        "snippet": "std::set is an associative container that contains a sorted set of unique objects of type Key . Sorting is done using the key comparison function Compare."
+      }
+    ]
+  },
+  {
+    "topic": "C++ smart pointers RAII memory management",
+    "file": "20261128-023331-c-smart-pointers-raii-memory-management.md",
+    "created": "2026-11-28T02:33:31.133885+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Smart pointers (Modern C++) | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp?view=msvc-170",
+        "snippet": "Smart pointers are defined in the std namespace in the header file. They're crucial to the Resource Acquisition Is Initialization (RAII) programming idiom. The main goal of this idiom is to ensure that resource acquisition occurs at the same time that the object is initialized."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Smart Pointers in C++ - GeeksforGeeks",
+        "url": "https://www.geeksforgeeks.org/cpp/smart-pointers-cpp/",
+        "snippet": "Smart pointers are objects that manage dynamically allocated memory automatically. They are provided by the C++ Standard Library and help manage the lifetime of dynamically allocated objects."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "RAII and smart pointers in C++ - Stack Overflow",
+        "url": "https://stackoverflow.com/questions/395123/raii-and-smart-pointers-in-c",
+        "snippet": "In practice with C++, what is RAII, what are smart pointers, how are these implemented in a program and what are the benefits of using RAII with smart pointers?"
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Mastering Memory Management in Modern C++: Smart Pointers and RAII",
+        "url": "https://jessn-dev.github.io/engineering-blog/blog/2026-08-18-computer-memory-c-code/",
+        "snippet": "A comprehensive guide to C++ memory management, focusing on smart pointers (unique_ptr, shared_ptr, weak_ptr) and the Resource Acquisition Is Initialization (RAII) idiom for robust, leak-free code."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Qué son y cómo usar smart pointers en C++ - luisllamas.es",
+        "url": "https://www.luisllamas.es/cpp-que-son-smart-pointers/",
+        "snippet": "Aprende qué son los smart pointers y cómo gestionan automáticamente la memoria mediante RAII, unique_ptr, shared_ptr y weak_ptr."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Resource Acquisition Is Initialization - GeeksforGeeks",
+        "url": "https://www.geeksforgeeks.org/cpp/resource-acquisition-is-initialization/",
+        "snippet": "Before understanding RAII, let's see the problems that arise when resources are managed manually. Resources such as files, memory, sockets, and mutexes require explicit cleanup."
+      }
+    ]
+  },
+  {
+    "topic": "C++ multithreading std::thread concurrency",
+    "file": "20261128-023440-c-multithreading-std-thread-concurrency.md",
+    "created": "2026-11-28T02:34:40.572995+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Concurrency support library (since C++11) - cppreference.com",
+        "url": "https://en.cppreference.com/cpp/thread",
+        "snippet": "C++ includes built-in support for threads, atomic operations, mutual exclusion, condition variables, and futures. Threads enable programs to execute across several processor cores."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Concurrency in C++ - GeeksforGeeks",
+        "url": "https://www.geeksforgeeks.org/cpp/cpp-concurrency/",
+        "snippet": "Concurrency refers to the ability to process multiple tasks or threads at the same time. It is used to improve the program's performance and response time. In this article, we will discuss how concurrency is achieved in C++ and what are its benefits."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Multi-threaded executions and data races (since C++11 ... - Reference",
+        "url": "https://en.cppreference.com/cpp/language/multithread",
+        "snippet": "Under a hosted implementation, a C++ program can have more than one thread running concurrently. The execution of each thread proceeds as defined by the rest of this page."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Multithreading in C++ - GeeksforGeeks",
+        "url": "https://www.geeksforgeeks.org/cpp/multithreading-in-cpp/",
+        "snippet": "Multithreading is a programming technique in which a program is divided into multiple threads that can run concurrently. It helps improve performance and responsiveness by allowing multiple tasks to execute simultaneously while sharing the same memory space."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ Concurrency and Multithreading | Medium",
+        "url": "https://medium.com/@AlexanderObregon/concurrency-and-multithreading-in-c-5ede6aa06241",
+        "snippet": "Explore the essentials of multithreading in C++, including std::thread, mutexes, and best practices for thread safety in your applications."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ multithreading basics: std::thread, mutexes, condition variables ...",
+        "url": "https://friendlyuser.github.io/posts/tech/2023/C++_Multithreading_and_Concurrency_A_Comprehensive_Guide/",
+        "snippet": "Since C++11 the standard library has had portable threads, mutexes, condition variables, atomics and futures, so you no longer need pthreads or the Win32 API for the basics. This post walks through those pieces with examples that compile as written."
+      }
+    ]
+  },
+  {
+    "topic": "C++ templates metaprogramming concepts",
+    "file": "20261128-023527-c-templates-metaprogramming-concepts.md",
+    "created": "2026-11-28T02:35:27.932377+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Template Metaprogramming in C++ - GeeksforGeeks",
+        "url": "https://www.geeksforgeeks.org/cpp/template-metaprogramming-in-c/",
+        "snippet": "Template metaprogramming is a way to make the compiler do calculations or decisions at compile time instead of at runtime. It uses templates (like class or typename) to write code that generates other code automatically."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ Templates and Metaprogramming Explained | Medium",
+        "url": "https://medium.com/@AlexanderObregon/c-templates-and-metaprogramming-214a7b0db803",
+        "snippet": "In this article, we will explore the concepts of C++ templates and metaprogramming, discussing advanced techniques and their applications in generating efficient and reusable code."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "PDF Metaprogramming Techniques in Modern C++ - simplifycpp.org",
+        "url": "https://simplifycpp.org/books/cpp/Metaprogramming_Techniques_in_Modern_CPP.pdf",
+        "snippet": "This booklet, \"Metaprogramming Techniques in Modern C++\", was created to provide a practical, concise, and modern overview of metaprogramming in C++, from C++11 to the upcoming C++26 features."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Template Metaprogramming - cppreference.com",
+        "url": "https://en.cppreference.com/cpp/language/template_metaprogramming",
+        "snippet": "Template metaprogramming is a family of techniques to create new types and compute values at compile time. C++ templates are Turing complete if there are no limits to the amount of recursive instantiations and the number of allowed state variables."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "PDF Template Metaprogramming in Modern C++ - simplifycpp.org",
+        "url": "https://simplifycpp.org/books/minibooklet/mini_booklet_Template_Metaprogramming_concise.pdf",
+        "snippet": "Every advanced Template Metaprogramming technique—recursive templates, type traits, SFINAE, Concepts, and compile-time dispatch—relies directly on the rules described in this chapter."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ Template Metaprogramming - Compile N Run",
+        "url": "https://www.compilenrun.com/docs/language/cpp/cpp-templates/cpp-template-metaprogramming/",
+        "snippet": "A comprehensive guide to C++ template metaprogramming concepts, techniques, and real-world applications for beginners"
+      },
+      {
+        "provider": "Hacker News",
+        "title": "A Concept and Template Metaprogramming Approach to Session Types in C++",
+        "url": "https://maxtaylor.dev/posts/2023/05/cpp-session-types",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "topic": "Eigen C++ linear algebra matrix documentation",
+    "file": "20261128-023558-eigen-c-linear-algebra-matrix-documentation.md",
+    "created": "2026-11-28T02:35:58.500419+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Eigen: A C++ template library for linear algebra",
+        "url": "https://libeigen.gitlab.io/",
+        "snippet": "Eigen is a C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms. Download The latest stable release is Eigen 5.0.1."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Documentation | Eigen: A C++ template library for linear algebra",
+        "url": "https://libeigen.gitlab.io/documentation/",
+        "snippet": "Eigen 3.3 © 2026 The Eigen Authors Privacy Policy"
+      },
+      {
+        "provider": "SearXNG",
+        "title": "PDF Introduction to Eigen - Linaro",
+        "url": "https://static.linaro.org/connect/webinars/presentations/Eigen_Webinar_3.pdf",
+        "snippet": "Eigen is a C++ template library for linear algebra: matrices, tensors, vectors, numerical solvers, and related algorithms. https://eigen.tuxfamily.org/"
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Eigen is a C++ template library for linear algebra: matrices ... - GitHub",
+        "url": "https://github.com/PX4/eigen",
+        "snippet": "Eigen is a C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms. - PX4/eigen."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Eigen (C++ library) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eigen_(C%2B%2B_library)",
+        "snippet": "Eigen is a high-level C++ library of template headers for linear algebra, matrix and vector operations, geometrical transformations, numerical solvers and related algorithms."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "The Eigen linear algebra library - nanobind documentation",
+        "url": "https://nanobind.readthedocs.io/en/latest/eigen.html",
+        "snippet": "The Eigen linear algebra library ¶ Eigen is a header-only C++ library for linear algebra that offers dense and sparse matrix types along with a host of algorithms that operate on them."
+      }
+    ]
+  },
+  {
+    "topic": "CMake modern tutorial C++ build syste",
+    "file": "20261128-023848-cmake-modern-tutorial-c-build-syste.md",
+    "created": "2026-11-28T02:38:48.949342+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "CMake Tutorial — Mastering CMake",
+        "url": "https://cmake.org/cmake/help/book/mastering-cmake/cmake/Help/guide/tutorial/",
+        "snippet": "The CMake tutorial provides a step-by-step guide that covers common build system issues that CMake helps address. Seeing how various topics all work together in an example project can be very helpful."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "CMake Mastery: Modern C++ Build Systems — A Complete Guide",
+        "url": "https://techietory.com/cmake-mastery-modern-cpp-build-systems/",
+        "snippet": "Master CMake for modern C++ projects — learn targets, properties, find_package, FetchContent, generator expressions, testing with CTest, and professional project structure."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "CMake Tutorial — CMake 4.5.0 Documentation",
+        "url": "https://cmake.org/cmake/help/latest/guide/tutorial/index.html",
+        "snippet": "The CMake tutorial provides a step-by-step guide that covers common build system issues that CMake helps address. Seeing how various topics all work together in an example project can be very helpful. The tutorial source code examples are available in this archive."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "CMake Build System Guide — Complete Cross-Platform C and C++ Builds",
+        "url": "https://tutorials.dodatech.com/build-projects-more/cmake-guide/",
+        "snippet": "In this tutorial, you'll learn about CMake Build System Guide. We cover key concepts, practical examples, and best practices to help you understand and apply this topic effectively."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "PDF Mastering Modern CMake - simplifycpp.org",
+        "url": "https://simplifycpp.org/books/Mastering_Modern_CMake.pdf",
+        "snippet": "CMake offers several advantages over traditional build systems like Make and Autotools: • Cross-Platform Support: CMake can generate build files for various platforms, whereas Make and Autotools are often tailored for Unix-like systems."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "C++ Build Systems in 2026 | hacking C++",
+        "url": "https://hackingcpp.com/cpp/tools/build_systems",
+        "snippet": "tool for generating compilation databases (compile_commands.json) for clang tooling and/or LSP language servers. Fairly new system still under development. My advice: stay away from autotools if you can. Found this useful? Share it: An opinionated list of popular build systems for C++ in 2026."
+      }
+    ]
+  },
+  {
+    "topic": "recetas canibales",
+    "file": "20261128-192456-recetas-canibales.md",
+    "created": "2026-11-28T19:24:56.764632+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Recetas - 7 Caníbales",
+        "url": "https://www.7canibales.com/recetas/",
+        "snippet": "RECETAS VERDES Berenjenas horneadas, Jair Téllez 801 visitas | Amaya Permitido abusar de la berenjena 1 visitas | Paula Fernández Puerro, infusión de anís, lemongrass e hinojo, emulsión verde de puerro, demiglace y raíces crujientes 974 visitas | Xavier Pellicer Berenjena confitada, cremoso de apionabo y salsa de miso 2 visitas | 7Caníbales"
+      },
+      {
+        "provider": "SearXNG",
+        "title": "(PDF) Recetario Caníbal - Academia.edu",
+        "url": "https://www.academia.edu/143625370/Recetario_Cani_bal",
+        "snippet": "Las sesiones caníbales durante el 2021 oscilaron siempre entre la hora y media y las dos horas, aunque hubo algunas ocasiones en que duraron incluso más, pues las delicias del banquete nos hacían olvidarnos del tiempo."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Las recetas de Hannibal Lecter: el libro que recopila preparaciones de ...",
+        "url": "https://www.eltrecetv.com.ar/cucinare/2021/07/06/las-recetas-de-hannibal-lecter-el-libro-que-recopila-preparaciones-de-inspiracion-canibal-en-homenaje-al-celebre-personaje-de-ficcion/",
+        "snippet": "6 jul 2021 ... Las recetas de Hannibal Lecter: el libro que recopila preparaciones de inspiración caníbal en homenaje al célebre personaje de ficción · ¿Te ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Ingredientes para la receta: - Cuaderno de Cultura Científica",
+        "url": "https://culturacientifica.com/2023/01/12/canibales/",
+        "snippet": "El ron es deseable en principio, pero en poco tiempo lleva a broncas, follones y cirrosis. Por el contrario, los caníbales son mucho más interesantes. Su filosofía gastronómica (la de los caníbales) es, en general, novedosa y muy liberal para las costumbres y la cultura del náufrago occidental."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "7 canibales - 101 blog de cocina",
+        "url": "https://101blogdecocina.com/blog/7-canibales",
+        "snippet": "7 canivales cuenta con secciones de: actualidad, opinión,entrevistas, de vinos, on de rocks, la despensa y recetas. 7 canibales. Revistas gastronómicas."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "101 recetas para practicar el canibalismo - Jot Down",
+        "url": "https://www.jotdown.es/2014/08/101-recetas-para-practicar-el-canibalismo/",
+        "snippet": "20 ago 2014 ... Verdadera historia y descripción de un país de salvajes desnudos, feroces y caníbales situado en el nuevo mundo América, desconocido en la ..."
+      }
+    ]
+  },
+  {
+    "topic": "los putos guiones de peppa pig",
+    "file": "20261128-193937-los-putos-guiones-de-peppa-pig.md",
+    "created": "2026-11-28T19:39:37.525977+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Ver Peppa Pig Temporada 1 Episodio 39 - El museo - HBO Max",
+        "url": "https://www.hbomax.com/do/es/show/b5228b0a-d96a-41bd-b52c-4056862b0991/s1/e39-el-museo/5736b8f0-4f5b-48b5-8f7c-9cde2b6fcccf",
+        "snippet": "17 nov 2026 ... : Peppa y su familia visitan el museo. Peppa disfruta las habitacions del rey y la reina y se imagina como una reina. Los planes empiezan desde."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Los dibujos animados de Peppa Pig: consumo mediático, patrones ...",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/8090166.pdf",
+        "snippet": "Si atendemos a estos aspectos, es de resaltar la gran labor llevada a cabo por los dobladores y guionistas en la adecuación del lenguaje verbal y la ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Algo no me cuadra aquí - Peppa Pig drama y novelas - TikTok",
+        "url": "https://www.tiktok.com/@_juandi3gol/video/7674782844610284822",
+        "snippet": "16 ago 2026 ... Posibles puntos de interés para espectadores - Inconsistencias de la historia: buscar escenas que contradigan episodios previos o reglas ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Peppa Pig saca al Tottenham de los puestos de descenso",
+        "url": "https://stories.as.com/amp/peppa-pig-saca-al-ottenham-de-los-puestos-de-descenso",
+        "snippet": "Se ha jugado solo un partido desde el alboroto y la historia ha dado un giro de guion. Peppa ha pasado de ´villana´ a heroína para los Spurs. El cuadro de ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Peppa Pig normaliza la pérdida auditiva - GAES",
+        "url": "https://www.gaes.es/noticias-salud-auditiva/peppa-pig-normaliza-la-perdida-auditiva",
+        "snippet": "5 oct 2026 ... ... guiones de series tan conocidas como 'Los Bridgerton'. Happy couple relaxing on cozy sofa at sunset. La hipoacusia infantil afecta a 5 de ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "CineMaths Paradise: Peppa Pig y las ecuaciones de segundo grado",
+        "url": "http://cinemathsparadise.blogspot.com/2015/01/peppa-pig-y-las-ecuaciones-de-segundo.html",
+        "snippet": "14 ene 2015 ... ... guionistas suelen deslizar pequeños guiños visuales y bromas sutiles pensadas para los adultos que ven la serie acompañando a sus hijos."
+      }
+    ]
+  },
+  {
+    "topic": "guion capitulo 1 peppa pig, todos los textos completos",
+    "file": "20261128-194331-guion-capitulo-1-peppa-pig-todos-los-textos-comp.md",
+    "created": "2026-11-28T19:43:31.556970+00:00",
+    "sources": [
+      {
+        "provider": "SearXNG",
+        "title": "Guion Bilingüe: Peppa y George en Charcos | PDF - Scribd",
+        "url": "https://es.scribd.com/document/975722602/Peppa-y-George-Muddy-Puddles-Guion",
+        "snippet": "El documento es un guion bilingüe del episodio 1 de Peppa Pig que incluye diálogos en inglés y español, junto con pronunciaciones británica y americana. Está diseñado para ayudar a los estudiantes a practicar inglés de manera divertida y natural."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Peppa Pig para aprender español. T01-E52",
+        "url": "https://superespanol.com/dibujos-animados/peppa-pig-en-espanol-t01-e52/",
+        "snippet": "Transcripción del capítulo ; Peppa: Yo soy Peppa pig. Este es mi hermano pequeño George. Esta es Mamá Pig y este Papá Pig. Peppa Pig. Narrador: ; Abuelo Dog: ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Peppa y George: Aventura en charcos | PDF | Nieve | Lentes - Scribd",
+        "url": "https://es.scribd.com/document/735163865/Peppa-pig-spanish",
+        "snippet": "El documento narra varias historias cortas sobre Peppa Pig y su familia. En la primera historia, Peppa y su hermano George salen a jugar en los charcos de ..."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Peppa Pig en Español Episodios completos | Pepa la cerdita",
+        "url": "https://www.youtube.com/watch?v=0IoepaGh2Tw",
+        "snippet": "29 ene 2020 ... Peppa Pig en Español Episodios completos | Amigos por correspondencia | Pepa ... ONE UK LTD 2003. Peppa Pig created by Mark Baker and Neville"
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Peppa Pig El viejo sillon de papa | PDF - Slideshare",
+        "url": "https://es.slideshare.net/slideshow/peppa-pig-el-viejo-sillon-de-papa-40293661/40293661",
+        "snippet": "Guión de Juego- La Casa de Peppa Pig. porAsociación Autismo León. 12 ... Guía Completa para Realizar un Comentario Crítico de Texto en 1º Bachillerato."
+      },
+      {
+        "provider": "SearXNG",
+        "title": "Peppa Pig para aprender español. T01-E03",
+        "url": "https://superespanol.com/dibujos-animados/peppa-pig-en-espanol-t01-e03/",
+        "snippet": "¡Tienes que jugar en otra parte! Narrador: George quiere jugar con Peppa. Se siente un poco solo. Mamá Pig: George necesito ayuda, estoy haciendo galletas ..."
+      }
+    ]
+  }
+]

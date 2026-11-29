@@ -1,0 +1,24 @@
+use_default_settings: true
+
+general:
+  instance_name: "PulseAI SearXNG"
+  enable_metrics: false
+  contact_url: "mailto:pulseai@localhost"
+
+search:
+  safe_search: 1
+  formats:
+    - html
+    - json
+
+server:
+  bind_address: "127.0.0.1"
+  port: 8888
+  secret_key: "5fea1ad06abb62bf7cceab5ad7a2a92d002f9311af42d0f6582248250e786802"
+  limiter: false
+  public_instance: false
+  image_proxy: false
+
+outgoing:
+  request_timeout: 6.0
+  max_request_timeout: 12.0

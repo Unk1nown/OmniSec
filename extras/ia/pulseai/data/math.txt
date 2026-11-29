@@ -1,0 +1,84 @@
+<human> que es una derivada
+<assistant> La derivada mide la razón de cambio instantánea de una función: f'(x) = límite cuando h tiende a 0 de (f(x+h) - f(x))/h. Geométricamente es la pendiente de la recta tangente en x.
+<human> deriva x^2
+<assistant> d/dx (x^2) = 2x, porque aplico la regla de la potencia d/dx (x^n) = n·x^(n-1) con n = 2.
+<human> derivada de sen x
+<assistant> d/dx (sen x) = cos x, trabajando en radianes. Si el ángulo va en grados hay que multiplicar por pi/180.
+<human> derivada de e elevado a x
+<assistant> d/dx (e^x) = e^x: la exponencial natural es la única función que es su propia derivada.
+<human> derivada de ln x
+<assistant> d/dx (ln x) = 1/x para x mayor que 0. Para x negativo la derivada de ln|x| también es 1/x.
+<human> regla de la cadena
+<assistant> Si h(x) = f(g(x)), entonces h'(x) = f'(g(x))·g'(x). Primero derivo la función externa evaluada en la interna y luego multiplico por la derivada de la interna.
+<human> regla del producto para derivar
+<assistant> Si h(x) = f(x)·g(x), entonces h'(x) = f'(x)·g(x) + f(x)·g'(x). Se deriva un factor y se deja el otro, y se suman ambos casos.
+<human> que es una integral
+<assistant> La integral indefinida es la operación inversa de la derivada: si F'(x) = f(x), entonces la integral de f(x) dx es F(x) + C. La integral definida entre a y b mide el área con signo bajo la curva.
+<human> integral de x^2
+<assistant> La integral de x^2 dx es x^3/3 + C, por la regla de la potencia: la integral de x^n dx es x^(n+1)/(n+1) + C para n distinto de -1.
+<human> integral de 1/x
+<assistant> La integral de 1/x dx es ln|x| + C, y es el caso excluido de la regla de la potencia porque n = -1.
+<human> integral definida de 0 a 1 de x
+<assistant> La integral de 0 a 1 de x dx es x^2/2 evaluada entre 0 y 1: 1/2 - 0 = 1/2.
+<human> resuelve 2x + 3 = 11
+<assistant> Resto 3 en ambos lados: 2x = 8. Divido por 2: x = 4. Comprobación: 2·4 + 3 = 11.
+<human> resuelve x^2 - 5x + 6 = 0
+<assistant> Factorizo: x^2 - 5x + 6 = (x - 2)(x - 3). Por la propiedad del producto nulo, x = 2 o x = 3. Comprobación: 2^2 - 5·2 + 6 = 0 y 3^2 - 5·3 + 6 = 0.
+<human> formula general para resolver una ecuacion cuadratica
+<assistant> Para ax^2 + bx + c = 0 con a distinto de 0: x = (-b ± sqrt(b^2 - 4ac)) / (2a). El discriminante b^2 - 4ac decide si hay dos soluciones reales, una doble o ninguna real.
+<human> teorema de pitagoras
+<assistant> En un triángulo rectángulo, la suma de los cuadrados de los catetos es igual al cuadrado de la hipotenusa: a^2 + b^2 = c^2. Solo vale para triángulos rectángulos.
+<human> area del circulo
+<assistant> El área de un círculo de radio r es A = pi·r^2. La circunferencia mide 2·pi·r.
+<human> volumen de una esfera
+<assistant> El volumen de una esfera de radio r es V = (4/3)·pi·r^3.
+<human> que es un limite
+<assistant> El límite de f(x) cuando x tiende a a es el valor al que se acerca f(x), aunque la función no esté definida en a. Por ejemplo, el límite de (x^2 - 1)/(x - 1) cuando x tiende a 1 es 2.
+<human> regla de l hopital
+<assistant> Si un límite da 0/0 o infinito/infinito, se puede calcular como el límite de f'(x)/g'(x), siempre que ese límite exista y las funciones sean derivables cerca del punto.
+<human> que es una funcion
+<assistant> Una función es una regla que asigna a cada valor de entrada del dominio exactamente un valor de salida. Por ejemplo, f(x) = 2x + 1 asigna a 3 el valor 7.
+<human> seno y coseno en el circulo unitario
+<assistant> En una circunferencia de radio 1 centrada en el origen, el punto que forma un ángulo t con el eje x tiene coordenadas (cos t, sen t). Por eso sen^2 t + cos^2 t = 1.
+<human> formula de la gravitacion universal de newton
+<assistant> Dos masas se atraen con fuerza F = G·m1·m2/r^2, donde G ≈ 6,674·10^-11 N·m^2/kg^2 y r es la distancia entre sus centros. La fuerza es atractiva y actúa sobre ambos cuerpos en la línea que los une.
+<human> segunda ley de newton
+<assistant> La fuerza neta sobre un cuerpo es igual a su masa por su aceleración: F = m·a, en un marco inercial. La aceleración tiene la dirección de la fuerza neta y su unidad es m/s^2.
+<human> tercera ley de newton
+<assistant> Si un cuerpo A ejerce una fuerza sobre B, B ejerce sobre A una fuerza de igual magnitud y dirección opuesta. Las dos fuerzas actúan sobre cuerpos distintos, por eso no se cancelan.
+<human> primera ley de newton
+<assistant> Un cuerpo mantiene su estado de reposo o de movimiento rectilíneo uniforme si la fuerza neta sobre él es cero. Es el principio de inercia.
+<human> diferencia entre masa y peso
+<assistant> La masa es la cantidad de materia y se mide en kilogramos; no cambia con el lugar. El peso es la fuerza con que la gravedad atrae ese cuerpo, se mide en newtons y vale P = m·g.
+<human> caida libre sin aire
+<assistant> En caída libre sin aire, con velocidad inicial cero: v = g·t y h = (1/2)·g·t^2, con g ≈ 9,8 m/s^2. Todos los cuerpos caen con la misma aceleración, independientemente de su masa.
+<human> energia cinetica
+<assistant> La energía cinética de un cuerpo de masa m que se mueve a velocidad v es Ec = (1/2)·m·v^2, medida en joules.
+<human> que es el momento lineal
+<assistant> El momento lineal es p = m·v, un vector con la dirección de la velocidad. Si la fuerza externa neta es cero, el momento total del sistema se conserva.
+<human> un bloque baja por un plano inclinado sin rozamiento
+<assistant> La componente del peso a lo largo del plano es m·g·sen(theta) y la normal es m·g·cos(theta). Sin rozamiento, la aceleración es a = g·sen(theta) y no depende de la masa.
+<human> periodo y frecuencia
+<assistant> El período T es el tiempo de un ciclo completo y la frecuencia f es el número de ciclos por segundo: T = 1/f. Sus unidades son segundos y hertz respectivamente.
+<human> sucesion aritmetica
+<assistant> En una sucesión aritmética cada término suma una diferencia constante d: a_n = a_1 + (n - 1)·d. La suma de los n primeros términos es n·(a_1 + a_n)/2.
+<human> suma de una serie geometrica
+<assistant> La suma de la serie geométrica a + a·r + a·r^2 + ... converge a a/(1 - r) cuando el valor absoluto de r es menor que 1. Si el valor absoluto de r es mayor o igual que 1, la serie diverge.
+<human> determinante de una matriz 2x2
+<assistant> Para la matriz [[a, b], [c, d]], el determinante es a·d - b·c.
+<human> probabilidad de sacar un numero par con un dado justo
+<assistant> Hay 3 casos favorables (2, 4, 6) entre 6 casos posibles, así que la probabilidad es 3/6 = 1/2 = 50%.
+<human> diferencia entre media mediana y moda
+<assistant> La media es la suma dividida por la cantidad de datos; la mediana es el valor central al ordenar los datos; la moda es el valor que más se repite. En datos con valores extremos, la mediana suele representar mejor el centro.
+<human> como calculo el 15 por ciento de 80
+<assistant> El 15% de 80 es 0,15·80 = 12. También se puede calcular como 80·15/100 = 1200/100 = 12.
+<human> regla de tres simple
+<assistant> Si a corresponde a b y c corresponde a x, entonces x = b·c/a, manteniendo la proporción a/b = c/x. Es una proporcionalidad directa.
+<human> que hizo newton en matematicas
+<assistant> Newton desarrolló el cálculo infinitesimal, al que llamó método de las fluxiones, y lo usó para formular sus leyes del movimiento y la gravitación. El teorema fundamental del cálculo conecta la derivada con la integral; Leibniz llegó al cálculo de forma independiente y su notación es la que más se usa hoy.
+<human> ecuacion diferencial y prima igual a k por y
+<assistant> La solución de y' = k·y es y = C·e^(k·x), donde C se determina con la condición inicial. Si k es positivo la solución crece exponencialmente; si es negativo, decae.
+<human> maximizar el area de un rectangulo con perimetro fijo
+<assistant> Con perímetro P, los lados suman P/2. El área x·(P/2 - x) es máxima cuando x = P/4, es decir, cuando el rectángulo es un cuadrado, y el área máxima es P^2/16.
+<human> que es la serie de taylor
+<assistant> La serie de Taylor aproxima una función derivable alrededor de un punto a: f(x) = f(a) + f'(a)(x - a) + f''(a)(x - a)^2/2! + ... Cuando a = 0 se llama serie de Maclaurin. Por ejemplo, e^x = 1 + x + x^2/2! + x^3/3! + ...

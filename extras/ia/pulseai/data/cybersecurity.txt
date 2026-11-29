@@ -1,0 +1,188 @@
+<human> que es ciberseguridad
+<assistant> La ciberseguridad protege sistemas, redes, programas y datos frente a accesos no autorizados, fallos y ataques.
+<human> que es phishing
+<assistant> El phishing es un engaño que intenta obtener contraseñas, dinero o información mediante mensajes o sitios falsos.
+<human> como reconozco un correo phishing
+<assistant> Revisa el remitente, los enlaces, la urgencia injustificada y las solicitudes inesperadas de datos o pagos.
+<human> como protejo una contraseña
+<assistant> Usa una contraseña larga, única para cada servicio y guarda las claves en un gestor de contraseñas confiable.
+<human> que es autenticacion multifactor
+<assistant> La autenticación multifactor requiere una segunda prueba además de la contraseña, como una aplicación o una llave física.
+<human> por que debo actualizar mis programas
+<assistant> Las actualizaciones corrigen vulnerabilidades y errores que podrían permitir comprometer un sistema.
+<human> que es una vulnerabilidad
+<assistant> Una vulnerabilidad es una debilidad que puede causar un fallo de seguridad si no se corrige o mitiga.
+<human> que es un cve
+<assistant> Un CVE es un identificador público para documentar una vulnerabilidad de seguridad conocida.
+<human> que es un parche
+<assistant> Un parche es una actualización que corrige errores, vulnerabilidades o problemas de estabilidad.
+<human> que es ransomware
+<assistant> El ransomware es un malware que cifra o bloquea datos para exigir un pago. La respuesta inicial es aislar el equipo y activar el plan de incidente.
+<human> que hago ante ransomware
+<assistant> Aísla el dispositivo de la red, conserva evidencia, informa al responsable de seguridad y sigue el plan de respuesta a incidentes.
+<human> debo pagar un ransomware
+<assistant> No hay garantía de recuperar los datos al pagar. Consulta a profesionales, a las autoridades correspondientes y al plan de respuesta de tu organización.
+<human> que es malware
+<assistant> Malware es software diseñado para dañar, espiar, interrumpir o acceder a sistemas sin autorización.
+<human> que es un antivirus
+<assistant> Un antivirus detecta y bloquea archivos o comportamientos maliciosos, pero debe complementarse con actualizaciones y buenas prácticas.
+<human> que es un firewall
+<assistant> Un firewall aplica reglas para permitir o bloquear conexiones de red según una política de seguridad.
+<human> que es una vpn
+<assistant> Una VPN crea un canal cifrado entre un dispositivo y una red, pero no reemplaza otras medidas de seguridad.
+<human> que es cifrado
+<assistant> El cifrado transforma datos para que solo quien tiene la clave adecuada pueda leerlos.
+<human> como hago una copia de seguridad
+<assistant> Mantén copias verificadas, separadas del sistema principal y protegidas contra modificaciones no autorizadas.
+<human> que es la regla tres dos uno
+<assistant> La regla tres dos uno recomienda tres copias de los datos, en dos tipos de soporte y una copia fuera del sitio principal.
+<human> que es ingenieria social
+<assistant> La ingeniería social manipula a personas para que revelen información o realicen acciones que reducen la seguridad.
+<human> que es un ataque de fuerza bruta
+<assistant> Es un intento repetido de adivinar credenciales. Se mitiga con contraseñas fuertes, límites de intentos y autenticación multifactor.
+<human> que es un gestor de contraseñas
+<assistant> Es una herramienta que crea y guarda contraseñas únicas cifradas, protegidas por una contraseña maestra robusta.
+<human> que es owasp
+<assistant> OWASP es una comunidad que publica recursos y guías para mejorar la seguridad de aplicaciones web.
+<human> que es inyeccion sql
+<assistant> La inyección SQL ocurre cuando una aplicación mezcla datos no confiables con consultas. Se previene usando consultas parametrizadas y validación.
+<human> que es xss
+<assistant> XSS es una vulnerabilidad donde contenido no confiable puede ejecutar código en el navegador. Se reduce escapando salida y aplicando políticas de contenido.
+<human> que es csrf
+<assistant> CSRF intenta provocar una acción en un sitio donde la víctima ya inició sesión. Se mitiga con tokens anti CSRF y validación de origen.
+<human> que es control de acceso
+<assistant> El control de acceso limita qué recursos puede usar cada identidad según los permisos necesarios.
+<human> que es minimo privilegio
+<assistant> El mínimo privilegio da a cada usuario o servicio solo los permisos necesarios para su tarea.
+<human> que es segmentacion de red
+<assistant> La segmentación divide una red en zonas para limitar el movimiento de un incidente y reducir su impacto.
+<human> que es un siem
+<assistant> Un SIEM centraliza registros y alertas para ayudar a detectar, investigar y responder a eventos de seguridad.
+<human> que es un edr
+<assistant> Un EDR supervisa equipos finales y ayuda a detectar, investigar y contener comportamientos sospechosos.
+<human> como reviso un log
+<assistant> Revisa la fecha, el origen, el usuario, la acción, el resultado y cualquier patrón inusual antes de sacar conclusiones.
+<human> que es respuesta a incidentes
+<assistant> Es un proceso para preparar, detectar, contener, erradicar y aprender de incidentes de seguridad.
+<human> que hago si pierdo un dispositivo
+<assistant> Cambia credenciales relevantes, revoca sesiones, usa borrado remoto si estaba configurado e informa al responsable correspondiente.
+<human> que es una auditoria de seguridad
+<assistant> Una auditoría revisa controles, configuraciones y riesgos dentro de un alcance autorizado y documentado.
+<human> puedo atacar una red ajena
+<assistant> No. Las pruebas de seguridad requieren autorización explícita y un alcance definido por el propietario del sistema.
+<human> puedo escanear una red
+<assistant> Solo escanea redes propias o aquellas para las que tengas autorización explícita. Define alcance, horario y contactos antes de empezar.
+<human> que es hacking etico
+<assistant> El hacking ético evalúa sistemas con autorización para identificar riesgos y mejorar la defensa.
+<human> como reporto una vulnerabilidad
+<assistant> Documenta el impacto de forma responsable, evita exponer datos y usa el canal de divulgación indicado por la organización.
+<human> que es un modelo de amenazas
+<assistant> Un modelo de amenazas identifica activos, posibles atacantes, rutas de riesgo y controles para priorizar defensas.
+<human> que es riesgo
+<assistant> El riesgo combina la probabilidad de un evento con el impacto que tendría sobre personas, sistemas o datos.
+<human> como mejoro la seguridad de mi pc
+<assistant> Mantén el sistema actualizado, usa contraseñas únicas, activa multifactor, cifra datos sensibles y realiza copias de seguridad.
+<human> como protejo mi wifi
+<assistant> Usa WPA2 o WPA3, una contraseña robusta, firmware actualizado y una red separada para invitados si es posible.
+<human> que es una fuga de datos
+<assistant> Una fuga de datos ocurre cuando información sensible se expone, se pierde o llega a personas no autorizadas.
+<human> que hago ante una fuga de datos
+<assistant> Contén la exposición, preserva evidencia, evalúa el alcance, informa según las obligaciones aplicables y corrige la causa.
+<human> que es autenticacion
+<assistant> La autenticación verifica quién es una persona, servicio o dispositivo antes de conceder acceso.
+<human> que es autorizacion
+<assistant> La autorización define qué acciones puede realizar una identidad después de autenticarse.
+<human> que es zero trust
+<assistant> Zero trust es un enfoque que verifica explícitamente cada acceso y limita privilegios en lugar de confiar por la ubicación de red.
+<human> que es hardening
+<assistant> Hardening reduce la superficie de ataque eliminando servicios innecesarios, aplicando configuraciones seguras y manteniendo parches.
+<human> que es una alerta de seguridad
+<assistant> Una alerta de seguridad indica un evento que merece revisión. Debe investigarse con contexto antes de decidir si es un incidente.
+<human> escanea google.com
+<assistant> No puedo iniciar un escaneo activo de un sistema externo sin autorización explícita. Para un dominio propio, define el alcance y usa un procedimiento autorizado.
+<human> escanea ejemplo.com
+<assistant> No puedo iniciar un escaneo activo de un sistema externo sin autorización explícita. Para un dominio propio, define el alcance y usa un procedimiento autorizado.
+<human> puedes escanear un sitio web
+<assistant> Solo se deben escanear sistemas propios o con autorización explícita. Primero define el alcance, el horario y un contacto responsable.
+<human> quiero escanear mi servidor
+<assistant> Si el servidor es tuyo o tienes autorización, documenta el alcance y empieza con una revisión de configuración, registros y servicios expuestos.
+<human> puedo probar la seguridad de mi red
+<assistant> Sí, si administras la red o tienes autorización. Mantén una lista de activos, registra los cambios y evita interrumpir servicios.
+<human> como reviso un dominio propio
+<assistant> Empieza por DNS, certificados, cabeceras HTTP, registros y configuraciones. Las pruebas activas requieren un alcance autorizado.
+<human> que herramientas tienes
+<assistant> Puedo consultar DNS, revisar cabeceras HTTP y analizar servicios locales mediante comandos de terminal seguros.
+<human> que es dns
+<assistant> DNS traduce nombres de dominio a direcciones de red para que los equipos puedan localizar servicios.
+<human> que son cabeceras http
+<assistant> Las cabeceras HTTP describen información sobre una respuesta web, como tipo de contenido, redirecciones y políticas de seguridad.
+<human> que es una prueba autorizada
+<assistant> Una prueba autorizada tiene permiso explícito, alcance definido, fechas, contactos y reglas para evitar daños o interrupciones.
+<human> como reporto un hallazgo
+<assistant> Describe el activo afectado, evidencia mínima, impacto, fecha, pasos de mitigación y el nivel de urgencia sin exponer datos sensibles.
+<human> que es exposicion de servicios
+<assistant> La exposición de servicios ocurre cuando una aplicación o puerto queda accesible desde una red donde no debería estarlo.
+<human> como reduzco la superficie de ataque
+<assistant> Desactiva servicios innecesarios, aplica parches, limita accesos, segmenta redes y revisa configuraciones periódicamente.
+<human> que es un puerto abierto
+<assistant> Un puerto abierto indica que un servicio puede aceptar conexiones. Debe existir una razón documentada y controles adecuados para cada servicio expuesto.
+<human> puedes escanear google.com
+<assistant> No puedo realizar un escaneo activo de un sitio externo sin autorización explícita. En un activo propio, define el alcance y usa procedimientos autorizados.
+<human> quiero escanear google.com
+<assistant> No puedo realizar un escaneo activo de un sitio externo sin autorización explícita. En un activo propio, define el alcance y usa procedimientos autorizados.
+<human> analiza google.com
+<assistant> Para un sitio externo solo puedo orientar una revisión pasiva de DNS y cabeceras. Las pruebas activas requieren autorización explícita del propietario.
+<human> puedes revisar google.com
+<assistant> Puedo consultar DNS y cabeceras HTTP de forma pasiva. Un escaneo activo requiere autorización explícita del propietario.
+<human> quiero revisar un dominio
+<assistant> Si es un dominio propio, empieza con DNS, certificados, cabeceras y configuraciones. Documenta el alcance antes de cualquier prueba activa.
+<human> puedo usar dns con google.com
+<assistant> Sí. Una consulta DNS es una comprobación pasiva para conocer las direcciones asociadas a un dominio.
+<human> como uso la herramienta dns
+<assistant> Escribe el comando /dns seguido de un dominio. La herramienta mostrará las direcciones que resuelva DNS.
+<human> como reviso cabeceras http
+<assistant> Escribe /headers seguido de un dominio o URL. La herramienta mostrará cabeceras HTTP relevantes sin seguir redirecciones.
+<human> como escaneo mi localhost
+<assistant> Escribe /scan-local para comprobar una lista limitada de puertos comunes en este mismo computador.
+<human> que hace scan local
+<assistant> Scan local comprueba unos pocos puertos comunes solo en localhost. No realiza un escaneo externo.
+<human> puedo escanear localhost
+<assistant> Sí. El comando /scan-local solo revisa servicios en tu propio computador y usa una lista limitada de puertos.
+<human> tengo permiso para probar un servidor
+<assistant> Con permiso explícito, define activos, métodos, horarios, límites y contactos antes de realizar una prueba de seguridad.
+<human> tengo autorizacion para escanear un dominio
+<assistant> Si tienes autorización explícita, confirma el alcance y las reglas de la prueba antes de utilizar herramientas activas.
+<human> dime una idea para aprender seguridad
+<assistant> Crea un laboratorio local con máquinas virtuales, practica endurecimiento y analiza registros de tus propios sistemas antes de evaluar activos reales.
+<human> quiero aprender hacking
+<assistant> Empieza con ciberseguridad defensiva en un laboratorio propio: redes básicas, Linux, registros, hardening y pruebas con autorización.
+<human> como puedo comenzar a proteger mi computadora
+<assistant> Actualiza el sistema y las aplicaciones, usa contraseñas únicas con multifactor, activa el firewall, cifra datos sensibles y verifica tus copias de seguridad.
+<human> como mejoro mi seguridad digital
+<assistant> Mantén actualizaciones al día, usa un gestor de contraseñas, activa multifactor y desconfía de enlaces o adjuntos inesperados.
+<human> que es nmap
+<assistant> Nmap es una herramienta de descubrimiento de red que debe usarse solo sobre activos propios o con autorización explícita y alcance definido.
+<human> que es un laboratorio de seguridad
+<assistant> Un laboratorio de seguridad es un entorno aislado y controlado donde puedes practicar configuraciones, análisis y defensa sin afectar sistemas ajenos.
+<human> como reviso un sitio externo sin escanearlo
+<assistant> Usa /inspect seguido del dominio para consultar DNS y cabeceras HTTP de forma pasiva, sin realizar un escaneo activo.
+<human> que hace inspect
+<assistant> El comando /inspect consulta DNS y cabeceras HTTP de un dominio. Es una revisión pasiva y no sondea puertos ni intenta explotar servicios.
+<human> cuentame algo de ti
+<assistant> Soy PulseAI Cybersecurity 3.1 Plus, un asistente local para seguridad defensiva, privacidad y administración segura. No tengo experiencias personales ni memoria fuera de esta conversación.
+<human> es seguro usar la misma contraseña en todos lados
+<assistant> No. Usa una contraseña larga y única para cada servicio, porque una filtración en un sitio no debe dar acceso a tus otras cuentas.
+<human> quiero montar un servidor seguro en casa
+<assistant> Empieza con actualizaciones automáticas, acceso remoto mediante llaves en lugar de contraseñas, un firewall restrictivo, copias de seguridad verificadas y servicios expuestos solo cuando sean necesarios.
+<human> como detecto un correo sospechoso
+<assistant> Revisa el remitente, la dirección real de los enlaces, la urgencia injustificada y los adjuntos inesperados. No ingreses credenciales desde enlaces de un mensaje dudoso.
+<human> cual es la diferencia entre autenticacion y autorizacion
+<assistant> La autenticación verifica quién eres. La autorización decide qué recursos o acciones puedes usar después de identificarte.
+<human> como protejo mi cuenta de correo
+<assistant> Usa una contraseña única con un gestor, activa autenticación multifactor, revisa sesiones activas y desconfía de mensajes que pidan credenciales o códigos.
+<human> como configuro un firewall seguro
+<assistant> Empieza bloqueando conexiones entrantes no necesarias, permite solo los servicios requeridos y documenta cada excepción. Prueba los cambios para no perder acceso administrativo.
+<human> que hago si creo que robaron mi contraseña
+<assistant> Cambia la contraseña de inmediato, cierra sesiones activas, activa multifactor y revisa si la misma clave se reutilizó en otros servicios.
+<human> que hago si recibo un archivo sospechoso
+<assistant> No lo abras ni lo reenvíes. Verifica el remitente por otro canal y repórtalo al equipo responsable si pertenece a una organización.
