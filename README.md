@@ -1,5 +1,5 @@
 # OmniSec
-![tool](assets/omnisec.py)
+![tool](assets/OmniSec.png)
 
 ## 📦 Download
 
